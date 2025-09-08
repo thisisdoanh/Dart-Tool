@@ -1,0 +1,782 @@
+[
+  {
+    "zodiac": "Bélier",
+    "items": [
+      {
+        "STT": "1",
+        "short": "Dirigez avec courage, affinez avec patience.",
+        "long": "La confiance ne se développe pas en évitant l’échec, mais en allant de l’avant en sachant que vous pouvez vous relever après chaque chute."
+      },
+      {
+        "STT": "2",
+        "short": "De petites étincelles donnent naissance à des voyages audacieux.",
+        "long": "Même la plus petite étincelle de votre détermination peut déclencher un feu de forêt de changement en vous-même et chez les autres."
+      },
+      {
+        "STT": "3",
+        "short": "Agissez d’abord, puis façonnez le chemin.",
+        "long": "Chaque défi est une invitation ouverte à renforcer votre courage et à faire briller votre confiance."
+      },
+      {
+        "STT": "4",
+        "short": "Les cœurs courageux apprennent en faisant.",
+        "long": "Dirigez non seulement avec force, mais avec la vision de voir des opportunités là où d’autres voient des impasses."
+      },
+      {
+        "STT": "5",
+        "short": "L’énergie monte là où l’on se concentre.",
+        "long": "La vie récompense ceux qui agissent : soyez la raison pour laquelle quelque chose d’incroyable existera demain et n’existera pas aujourd’hui."
+      },
+      {
+        "STT": "6",
+        "short": "Commencez avant de vous sentir prêt.",
+        "long": "Les obstacles ne sont que des détours qui révèlent à quel point vous pouvez être débrouillard et acharné."
+      },
+      {
+        "STT": "7",
+        "short": "Faites de la peur votre professeur préféré.",
+        "long": "La passion vous nourrit, mais la concentration vous mènera plus loin : mariez les deux et regardez l'impossible devenir une routine."
+      },
+      {
+        "STT": "8",
+        "short": "La franchise ouvre des portes cachées.",
+        "long": "Le monde suit ceux qui osent faire le premier pas sans avoir besoin de toutes les réponses à l’avance."
+      },
+      {
+        "STT": "9",
+        "short": "Le courage naît de petits efforts.",
+        "long": "Lorsque la peur vous murmure des limites, répondez par une action qui déclare que vous êtes sans limites."
+      },
+      {
+        "STT": "10",
+        "short": "Transformez l’impulsion en intention.",
+        "long": "Vous êtes né pour inspirer l’action, pour prouver que le courage est contagieux et que l’élan est un choix."
+      },
+      {
+        "STT": "11",
+        "short": "Bougez vite, réparez gentiment.",
+        "long": "Votre esprit audacieux n’a jamais été conçu pour attendre dans une file d’attente : avancez, créez votre propre chemin et dirigez avec une intention sans peur."
+      },
+      {
+        "STT": "12",
+        "short": "Le feu a besoin d’un but pour briller.",
+        "long": "Votre énergie est un don : utilisez-la pour ouvrir la voie là où personne d’autre n’a osé commencer."
+      }
+    ]
+  },
+  {
+    "zodiac": "Taureau",
+    "items": [
+      {
+        "STT": "1",
+        "short": "Créez un confort qui nourrit le courage.",
+        "long": "Même dans un monde bruyant, votre constance silencieuse parle plus fort que n’importe quelle promesse vide."
+      },
+      {
+        "STT": "2",
+        "short": "Choisissez la qualité, respectez les limites.",
+        "long": "Chaque choix que vous faites construit une fondation pour quelque chose de plus grand que vous-même, et c’est votre héritage."
+      },
+      {
+        "STT": "3",
+        "short": "Engagez-vous et laissez vos racines vous soutenir.",
+        "long": "La stabilité est votre super pouvoir : ayez confiance que des pas lents et réfléchis vous mèneront plus loin que n’importe quel sprint imprudent."
+      },
+      {
+        "STT": "4",
+        "short": "Les cœurs ancrés portent des rêves lourds.",
+        "long": "Pour vous, le succès ne dépend pas de la rapidité, mais de la création de quelque chose qui vaut la peine d’être conservé pendant des années."
+      },
+      {
+        "STT": "5",
+        "short": "La patience rend la beauté pratique.",
+        "long": "Vous construisez des vies, des rêves et des avenirs brique par brique, avec la patience de les faire durer toute une vie."
+      },
+      {
+        "STT": "6",
+        "short": "Protégez la paix, puis poursuivez le progrès.",
+        "long": "Vous savez que la beauté est meilleure lorsqu’elle est associée à la durabilité : ce que vous créez résistera à l’épreuve du temps."
+      },
+      {
+        "STT": "7",
+        "short": "L’effort silencieux se transforme en force.",
+        "long": "Vous rappelez aux autres que le véritable luxe réside dans la tranquillité d’esprit et le confort de savoir qui vous êtes."
+      },
+      {
+        "STT": "8",
+        "short": "Les changements lents sont ceux qui durent le plus longtemps.",
+        "long": "Vous enseignez au monde que la patience ne consiste pas à attendre, mais à travailler tranquillement jusqu’à ce que le résultat soit indéniable."
+      },
+      {
+        "STT": "9",
+        "short": "La douce persistance remodèle la pierre.",
+        "long": "Votre présence calme a le pouvoir d’ancrer les tempêtes, tant en vous-même que chez ceux qui vous entourent."
+      },
+      {
+        "STT": "10",
+        "short": "La stabilité est un choix courageux.",
+        "long": "Votre détermination transforme chaque « peut-être » en « certainement » lorsque vous lui donnez suffisamment de temps pour le nourrir."
+      },
+      {
+        "STT": "11",
+        "short": "Des pas réguliers durent plus longtemps que des sprints soudains.",
+        "long": "Votre loyauté permet aux gens de se sentir suffisamment en sécurité pour prendre racine et fleurir là où ils sont plantés."
+      },
+      {
+        "STT": "12",
+        "short": "La valeur augmente avec des soins constants.",
+        "long": "Votre stabilité est un cadeau dans un monde qui change trop vite pour que la plupart puissent reprendre leur souffle."
+      }
+    ]
+  },
+  {
+    "zodiac": "Gémeaux",
+    "items": [
+      {
+        "STT": "1",
+        "short": "Changez votre angle, pas votre objectif.",
+        "long": "La conversation est votre art : avec chaque mot, vous ouvrez les portes de la compréhension et de la connexion."
+      },
+      {
+        "STT": "2",
+        "short": "La conversation est une pensée en mouvement.",
+        "long": "Chaque conversation avec toi est une aventure, et c'est un cadeau rare et précieux."
+      },
+      {
+        "STT": "3",
+        "short": "La curiosité relie des points inattendus.",
+        "long": "La variété vous nourrit : chaque nouvelle expérience est une autre page de l’histoire que vous écrivez sur vous-même."
+      },
+      {
+        "STT": "4",
+        "short": "La flexibilité est une liberté concentrée.",
+        "long": "Vous êtes la preuve que l’adaptabilité est une forme de génie, capable de s’épanouir dans n’importe quel environnement dans lequel vous entrez."
+      },
+      {
+        "STT": "5",
+        "short": "Les idées ont besoin d’air, pas de cages.",
+        "long": "Vous connectez des personnes qui autrement ne se rencontreraient jamais, tissant des communautés à partir de fils d’idées partagées."
+      },
+      {
+        "STT": "6",
+        "short": "Apprenez deux fois en enseignant une fois.",
+        "long": "Vous rappelez au monde que la connaissance est faite pour être partagée et non stockée."
+      },
+      {
+        "STT": "7",
+        "short": "Les pensées légères soulagent les jours difficiles.",
+        "long": "Vous enseignez aux gens que la meilleure façon d’apprendre est de continuer à poser des questions, même si les réponses changent avec le temps."
+      },
+      {
+        "STT": "8",
+        "short": "Les questions sont des ponts vers la compréhension.",
+        "long": "Vous transformez le changement en opportunité plus rapidement que la plupart des gens ne peuvent même nommer le problème."
+      },
+      {
+        "STT": "9",
+        "short": "Parlez gentiment, éditez courageusement.",
+        "long": "Votre charme ne réside pas seulement dans ce que vous dites, mais dans la façon dont vous écoutez avec une véritable curiosité."
+      },
+      {
+        "STT": "10",
+        "short": "Changez de voie pour voir plus clair.",
+        "long": "Votre créativité ne se limite pas à sortir des sentiers battus : elle remet en question la raison d’être de ces sentiers battus."
+      },
+      {
+        "STT": "11",
+        "short": "La variété maintient la sagesse éveillée.",
+        "long": "Votre double nature n’est pas un défaut, mais un spectre de possibilités dont les autres ne peuvent que rêver."
+      },
+      {
+        "STT": "12",
+        "short": "Les mots peuvent errer et pourtant arriver.",
+        "long": "Votre esprit bouge comme l’éclair, suscitant des idées qui inspirent la curiosité de tous ceux que vous rencontrez."
+      }
+    ]
+  },
+  {
+    "zodiac": "Cancer",
+    "items": [
+      {
+        "STT": "1",
+        "short": "Les limites permettent à l’amour de respirer.",
+        "long": "Le réconfort que vous apportez est aussi important que les conseils que vous partagez."
+      },
+      {
+        "STT": "2",
+        "short": "Prenez soin de vous profondément, portez-le légèrement.",
+        "long": "Vous ressentez profondément, et cette empathie est un super pouvoir dans un monde qui va souvent trop vite au-delà de l’émotion."
+      },
+      {
+        "STT": "3",
+        "short": "Les sentiments sont des guides fluides.",
+        "long": "Vous savez que la confiance se construit lentement mais peut durer éternellement si elle est traitée avec respect."
+      },
+      {
+        "STT": "4",
+        "short": "La douceur répare les endroits invisibles.",
+        "long": "Vous protégez sans étouffer, aimez sans condition et guidez sans exiger."
+      },
+      {
+        "STT": "5",
+        "short": "Tenez fermement, tenez légèrement.",
+        "long": "Vous prouvez que l’amour dans sa forme la plus silencieuse est souvent le plus puissant."
+      },
+      {
+        "STT": "6",
+        "short": "La maison est n’importe quel endroit où vous guérissez.",
+        "long": "Vous rappelez au monde que la vulnérabilité est un pont, pas une faiblesse."
+      },
+      {
+        "STT": "7",
+        "short": "Nourrissez ce que vous voulez garder.",
+        "long": "Vous comprenez que prendre soin des autres commence par prendre soin de soi-même."
+      },
+      {
+        "STT": "8",
+        "short": "Protégez la paix comme une promesse.",
+        "long": "Votre attention est une force tranquille qui protège les autres même lorsqu’ils ne réalisent pas qu’ils en ont besoin."
+      },
+      {
+        "STT": "9",
+        "short": "Le repos est un courage responsable.",
+        "long": "Votre maison, qu’elle soit physique ou émotionnelle, est un sanctuaire pour ceux qui ont la chance d’y entrer."
+      },
+      {
+        "STT": "10",
+        "short": "Les racines se souviennent de votre direction.",
+        "long": "Votre intuition lit les situations bien avant que les autres ne voient l’image complète."
+      },
+      {
+        "STT": "11",
+        "short": "La sensibilité est une clarté stratégique.",
+        "long": "Votre loyauté maintient les relations stables même à travers les tempêtes les plus violentes."
+      },
+      {
+        "STT": "12",
+        "short": "La douceur est un abri solide.",
+        "long": "Votre présence transforme des espaces inconnus en lieux d’appartenance."
+      }
+    ]
+  },
+  {
+    "zodiac": "Lion",
+    "items": [
+      {
+        "STT": "1",
+        "short": "L’audace a besoin de responsabilité.",
+        "long": "La reconnaissance signifie peu de chose comparée à la joie de savoir que vous avez égayé la journée de quelqu’un d’autre."
+      },
+      {
+        "STT": "2",
+        "short": "L'audace est une lumière disciplinée.",
+        "long": "Lorsque vous croyez en quelque chose, vous mettez tout votre cœur à le réaliser."
+      },
+      {
+        "STT": "3",
+        "short": "La bravoure semble se manifester.",
+        "long": "Vous inspirez les autres non pas par la perfection, mais en montrant le courage d’être vu tel que vous êtes."
+      },
+      {
+        "STT": "4",
+        "short": "Célébrez les autres pour grandir vous-même.",
+        "long": "Vous dirigez avec confiance, mais vous dirigez mieux lorsque vous élevez les autres avec vous."
+      },
+      {
+        "STT": "5",
+        "short": "La confiance est la gentillesse en action.",
+        "long": "Vous rendez les autres plus courageux simplement en croyant en eux."
+      },
+      {
+        "STT": "6",
+        "short": "L’or brille grâce au bon travail.",
+        "long": "Vous prouvez que le leadership consiste autant à servir qu’à guider."
+      },
+      {
+        "STT": "7",
+        "short": "Dirigez bruyamment, écoutez plus fort.",
+        "long": "Vous rappelez aux gens que l’expression de soi est un droit, pas un privilège."
+      },
+      {
+        "STT": "8",
+        "short": "La fierté bourdonne lorsque le but mène.",
+        "long": "Vous comprenez que le vrai pouvoir est gracieux, pas bruyant."
+      },
+      {
+        "STT": "9",
+        "short": "Partagez généreusement votre coup de projecteur.",
+        "long": "Votre générosité vous rend magnétique ; les gens se sentent valorisés simplement en étant à vos côtés."
+      },
+      {
+        "STT": "10",
+        "short": "Briller pour aider les autres à voir.",
+        "long": "Votre lumière ne fait pas que briller : elle réchauffe, inspire et fait sortir les autres de leur propre ombre."
+      },
+      {
+        "STT": "11",
+        "short": "La chaleur l'emporte plus longtemps que la force.",
+        "long": "Votre passion fait que les moments ordinaires ressemblent à des célébrations."
+      },
+      {
+        "STT": "12",
+        "short": "Votre rugissement peut aussi rassurer.",
+        "long": "Votre fierté est plus forte lorsqu’elle vient du fait d’accomplir quelque chose avec intégrité."
+      }
+    ]
+  },
+  {
+    "zodiac": "Vierge",
+    "items": [
+      {
+        "STT": "1",
+        "short": "Le soin est un métier, vous pouvez le voir.",
+        "long": "Vous trouvez satisfaction à transformer le chaos en clarté."
+      },
+      {
+        "STT": "2",
+        "short": "La clarté est l’outil le plus gentil.",
+        "long": "Vous aidez les autres à voir que le progrès repose sur de petites améliorations constantes."
+      },
+      {
+        "STT": "3",
+        "short": "Les détails déterminent le résultat.",
+        "long": "Vous vous fixez des normes élevées parce que vous savez que vous êtes capable de les atteindre."
+      },
+      {
+        "STT": "4",
+        "short": "Modifiez aujourd'hui pour faciliter demain.",
+        "long": "Vous prouvez que précision et compassion peuvent coexister."
+      },
+      {
+        "STT": "5",
+        "short": "Un retour honnête honore le potentiel.",
+        "long": "Vous rappelez au monde que la préparation est un acte d’amour."
+      },
+      {
+        "STT": "6",
+        "short": "Améliorez-vous doucement, maintenez-vous grandement.",
+        "long": "Vous voyez ce que les autres manquent et vous l’utilisez pour rendre la vie plus facile à tous ceux qui vous entourent."
+      },
+      {
+        "STT": "7",
+        "short": "L’ordre est une bonté envers le temps.",
+        "long": "Vous comprenez que l’organisation est une liberté déguisée."
+      },
+      {
+        "STT": "8",
+        "short": "La perfection est une pratique patiente.",
+        "long": "Votre souci du détail transforme un bon travail en résultats extraordinaires."
+      },
+      {
+        "STT": "9",
+        "short": "La précision rend le progrès pacifique.",
+        "long": "Votre attention se manifeste dans la façon dont vous affinez, améliorez et perfectionnez ce qui compte le plus."
+      },
+      {
+        "STT": "10",
+        "short": "Réduisez le bruit, révélez le sens.",
+        "long": "Votre patience avec le processus crée des résultats qui valent la peine d’être attendus."
+      },
+      {
+        "STT": "11",
+        "short": "Les petites réparations libèrent les grands avenirs.",
+        "long": "Votre sens pratique est l’équilibre entre les rêves et la réalité."
+      },
+      {
+        "STT": "12",
+        "short": "Les systèmes permettent d’économiser l’énergie future.",
+        "long": "Votre fiabilité fait de vous un pilier silencieux dans tout groupe ou projet."
+      }
+    ]
+  },
+  {
+    "zodiac": "Balance",
+    "items": [
+      {
+        "STT": "1",
+        "short": "Les accords maintiennent le courage connecté.",
+        "long": "Vous croyez que l’élégance vient de la gentillesse, pas seulement de l’apparence."
+      },
+      {
+        "STT": "2",
+        "short": "L'équilibre est actif et non passif.",
+        "long": "Vous aidez les autres à voir plusieurs côtés d’une même histoire."
+      },
+      {
+        "STT": "3",
+        "short": "La beauté commence par l’empathie.",
+        "long": "Vous inspirez les autres à travailler ensemble, et non les uns contre les autres."
+      },
+      {
+        "STT": "4",
+        "short": "Choisissez l’équité, puis choisissez à nouveau.",
+        "long": "Vous savez que la véritable connexion vient autant de l’écoute que de la parole."
+      },
+      {
+        "STT": "5",
+        "short": "Un compromis, pas un effacement de soi.",
+        "long": "Vous prouvez que la paix se construit et non se trouve."
+      },
+      {
+        "STT": "6",
+        "short": "La diplomatie façonne de dures vérités.",
+        "long": "Vous rappelez au monde que l’équité ne consiste pas à se ressembler, mais à comprendre ce dont chaque personne a réellement besoin."
+      },
+      {
+        "STT": "7",
+        "short": "Les choix élégants gagnent la confiance.",
+        "long": "Vous voyez la beauté dans l’équilibre et travaillez à la créer partout où vous allez."
+      },
+      {
+        "STT": "8",
+        "short": "La douceur peut encore être ferme.",
+        "long": "Vous comprenez que le compromis n’est pas une faiblesse mais une sagesse."
+      },
+      {
+        "STT": "9",
+        "short": "La grâce naît de bonnes limites.",
+        "long": "Votre diplomatie peut transformer des moments tendus en opportunités de croissance."
+      },
+      {
+        "STT": "10",
+        "short": "L’harmonie a besoin de limites honnêtes.",
+        "long": "Votre don est de trouver l’harmonie là où d’autres ne voient que conflit."
+      },
+      {
+        "STT": "11",
+        "short": "Écoutez la musique du milieu.",
+        "long": "Votre présence peut calmer une pièce avant même que vous ne parliez."
+      },
+      {
+        "STT": "12",
+        "short": "Les victoires partagées durent plus longtemps.",
+        "long": "Votre sens de la justice fait de vous une voix de confiance dans toute discussion."
+      }
+    ]
+  },
+  {
+    "zodiac": "Scorpion",
+    "items": [
+      {
+        "STT": "1",
+        "short": "Le courage est la vérité sans armure.",
+        "long": "Vous n’avez pas peur d’affronter les moments les plus sombres de la vie pour grandir."
+      },
+      {
+        "STT": "2",
+        "short": "La profondeur rend la dévotion durable.",
+        "long": "Vous pouvez voir du potentiel même dans ce que les autres considèrent comme brisé."
+      },
+      {
+        "STT": "3",
+        "short": "Les cœurs gardés peuvent encore briller.",
+        "long": "Vous inspirez les autres à vivre avec passion et détermination."
+      },
+      {
+        "STT": "4",
+        "short": "L'intensité a besoin de contenants sûrs.",
+        "long": "Vous protégez ceux qui vous sont chers avec une dévotion farouche."
+      },
+      {
+        "STT": "5",
+        "short": "L’intuition se souvient de ce que l’esprit oublie.",
+        "long": "Vous prouvez que force et sensibilité peuvent coexister."
+      },
+      {
+        "STT": "6",
+        "short": "La loyauté est une honnêteté sans peur.",
+        "long": "Vous comprenez que les fins ne sont que des transformations déguisées."
+      },
+      {
+        "STT": "7",
+        "short": "L'obsession s'affine lorsqu'elle est guidée.",
+        "long": "Vous comprenez que la vulnérabilité est la racine de la véritable intimité."
+      },
+      {
+        "STT": "8",
+        "short": "La puissance silencieuse déplace les montagnes.",
+        "long": "Vous accordez une grande importance à la loyauté par-dessus tout et vous la donnez sans hésitation une fois la confiance gagnée."
+      },
+      {
+        "STT": "9",
+        "short": "Les secrets rétrécissent au soleil.",
+        "long": "Votre profondeur est votre force : vous voyez ce qui se cache sous la surface lorsque d’autres ne font qu’effleurer."
+      },
+      {
+        "STT": "10",
+        "short": "Ils perdent leur peau pour rester en vie.",
+        "long": "Votre détermination vous rend inarrêtable lorsque votre cœur est engagé."
+      },
+      {
+        "STT": "11",
+        "short": "Transformez-vous ou laissez-vous entraîner par le temps.",
+        "long": "Votre intensité peut transformer les situations et inspirer le changement là où il est le plus nécessaire."
+      },
+      {
+        "STT": "12",
+        "short": "La confiance est une construction lente et sacrée.",
+        "long": "Votre présence exige de l’honnêteté, de votre part et de la part des autres."
+      }
+    ]
+  },
+  {
+    "zodiac": "Sagittaire",
+    "items": [
+      {
+        "STT": "1",
+        "short": "L’aventure est un optimisme discipliné.",
+        "long": "Vous croyez que la liberté est autant une question de responsabilité que de choix."
+      },
+      {
+        "STT": "2",
+        "short": "Posez des questions plus audacieuses.",
+        "long": "Vous inspirez les autres à explorer au-delà de leur zone de confort."
+      },
+      {
+        "STT": "3",
+        "short": "Les grandes images nécessitent de petits plans.",
+        "long": "Vous vivez avec une ouverture qui invite aux opportunités."
+      },
+      {
+        "STT": "4",
+        "short": "La franchise voyage le plus loin.",
+        "long": "Vous prouvez que l’espoir est une forme de courage."
+      },
+      {
+        "STT": "5",
+        "short": "La direction apparaît après le départ.",
+        "long": "Vous rappelez aux gens que l’aventure n’est pas seulement un voyage, c’est un état d’esprit."
+      },
+      {
+        "STT": "6",
+        "short": "La liberté respecte la responsabilité.",
+        "long": "Vous voyez chaque fin comme un nouveau départ qui vaut la peine d’être poursuivi."
+      },
+      {
+        "STT": "7",
+        "short": "L'espoir fonctionne comme prévu.",
+        "long": "Vous enseignez aux autres que la croissance vient de l’acceptation de l’inconnu."
+      },
+      {
+        "STT": "8",
+        "short": "Les horizons s'élargissent avec humilité.",
+        "long": "Votre esprit aventureux enrichit la vie de tous ceux qui vous entourent."
+      },
+      {
+        "STT": "9",
+        "short": "La joie est une cible mouvante.",
+        "long": "Votre curiosité alimente votre sagesse et rend la vie infiniment intéressante."
+      },
+      {
+        "STT": "10",
+        "short": "Riez légèrement, apprenez profondément.",
+        "long": "Votre honnêteté, bien qu’audacieuse, est enracinée dans l’attention."
+      },
+      {
+        "STT": "11",
+        "short": "Prenez des risques avec gentillesse, pas avec insouciance.",
+        "long": "Votre rire nous rappelle que la joie est une partie essentielle du voyage."
+      },
+      {
+        "STT": "12",
+        "short": "Promenez-vous pour aiguiser l'émerveillement.",
+        "long": "Votre optimisme ouvre des portes que le doute aurait gardées fermées."
+      }
+    ]
+  },
+  {
+    "zodiac": "Capricorne",
+    "items": [
+      {
+        "STT": "1",
+        "short": "L’ambition récompense l’effort constant.",
+        "long": "Vous êtes la preuve que le travail acharné est une forme de magie en soi."
+      },
+      {
+        "STT": "2",
+        "short": "Les limites rendent les progrès prévisibles.",
+        "long": "Vous créez de la sécurité non seulement pour vous-même, mais aussi pour ceux qui comptent sur vous."
+      },
+      {
+        "STT": "3",
+        "short": "Construisez des échelles, pas des piédestaux.",
+        "long": "Vous trouvez la force dans la structure et la clarté dans la planification."
+      },
+      {
+        "STT": "4",
+        "short": "Grimpez lentement pour rester fort.",
+        "long": "Vous inspirez les autres par votre capacité à rester concentré sous pression."
+      },
+      {
+        "STT": "5",
+        "short": "La discipline protège vos rêves.",
+        "long": "Vous savez que les objectifs à long terme reposent sur des habitudes quotidiennes."
+      },
+      {
+        "STT": "6",
+        "short": "Gagnez la confiance, puis maintenez-la.",
+        "long": "Vous rappelez au monde que la constance l’emporte sur l’intensité à long terme."
+      },
+      {
+        "STT": "7",
+        "short": "L’endurance surpasse l’enthousiasme.",
+        "long": "Vous prenez vos responsabilités non pas parce que c’est facile, mais parce que c’est juste."
+      },
+      {
+        "STT": "8",
+        "short": "La concentration termine ce que le talent commence.",
+        "long": "Vous comprenez que le véritable succès est durable et non précipité."
+      },
+      {
+        "STT": "9",
+        "short": "L'héritage grandit par étapes quotidiennes.",
+        "long": "Votre ambition est constante et déterminée."
+      },
+      {
+        "STT": "10",
+        "short": "Les plans sont des promesses que vous vous faites à vous-même.",
+        "long": "Votre discipline transforme les rêves en réalité, étape par étape."
+      },
+      {
+        "STT": "11",
+        "short": "La fiabilité est une brillance rare.",
+        "long": "Votre patience dans le processus crée des résultats durables."
+      },
+      {
+        "STT": "12",
+        "short": "La structure libère le courage.",
+        "long": "Votre résilience vient de la connaissance de la valeur de la persévérance."
+      }
+    ]
+  },
+  {
+    "zodiac": "Verseau",
+    "items": [
+      {
+        "STT": "1",
+        "short": "La connexion est la véritable technologie.",
+        "long": "Vous n’avez pas peur d’être différent si cela signifie être authentique."
+      },
+      {
+        "STT": "2",
+        "short": "La différence peut néanmoins être fiable.",
+        "long": "Vous pensez que l’innovation n’a de valeur que si elle profite au collectif."
+      },
+      {
+        "STT": "3",
+        "short": "L’empathie fait évoluer l’innovation.",
+        "long": "Vous défendez des idées qui remettent en question le statu quo."
+      },
+      {
+        "STT": "4",
+        "short": "Les idées sont des prototypes de changement.",
+        "long": "Vous créez des liens entre des personnes et des idées qui semblent être à des années-lumière l’une de l’autre."
+      },
+      {
+        "STT": "5",
+        "short": "Inventez doucement, incluez généreusement.",
+        "long": "Vous savez que le véritable progrès prend du temps et de la collaboration."
+      },
+      {
+        "STT": "6",
+        "short": "Les gentils rebelles redessinent l’avenir.",
+        "long": "Vous prouvez que l’intellect et l’empathie forment un couple puissant."
+      },
+      {
+        "STT": "7",
+        "short": "L'originalité est au service du collectif.",
+        "long": "Vous suscitez le changement en montrant qu’une personne peut influencer plusieurs personnes."
+      },
+      {
+        "STT": "8",
+        "short": "Le progrès a besoin de pilotes patients.",
+        "long": "Votre compassion donne du sens à votre créativité."
+      },
+      {
+        "STT": "9",
+        "short": "Remettez en question les règles, gardez les principes.",
+        "long": "Votre indépendance montre aux autres la valeur de la confiance en soi."
+      },
+      {
+        "STT": "10",
+        "short": "Partagez le crédit, multipliez l’impact.",
+        "long": "Votre perspicacité arrive souvent en avance sur son temps."
+      },
+      {
+        "STT": "11",
+        "short": "Pensez large, agissez avec sagesse.",
+        "long": "Votre originalité inspire les autres à penser différemment."
+      },
+      {
+        "STT": "12",
+        "short": "La vision est une responsabilité anticipée.",
+        "long": "Votre vision voit des possibilités là où d’autres voient des limites."
+      }
+    ]
+  },
+  {
+    "zodiac": "Poissons",
+    "items": [
+      {
+        "STT": "1",
+        "short": "L’art résout des problèmes silencieux.",
+        "long": "Vous trouvez du sens même dans les plus petits moments."
+      },
+      {
+        "STT": "2",
+        "short": "Croyez doucement, construisez régulièrement.",
+        "long": "On guérit grâce à la compréhension, pas seulement grâce aux conseils."
+      },
+      {
+        "STT": "3",
+        "short": "Les rêves dessinent les dessins de demain.",
+        "long": "Vous inspirez les autres à croire en des possibilités au-delà de ce qu’ils peuvent voir."
+      },
+      {
+        "STT": "4",
+        "short": "Laissez-vous porter, ne forcez pas.",
+        "long": "Vous prouvez que l’imagination est une force de changement réel."
+      },
+      {
+        "STT": "5",
+        "short": "Le pardon libère votre avenir.",
+        "long": "Vous rappelez aux gens que la douceur est une force."
+      },
+      {
+        "STT": "6",
+        "short": "L’imagination est une compassion pratique.",
+        "long": "Vous voyez de la beauté dans des endroits que la plupart des gens négligent."
+      },
+      {
+        "STT": "7",
+        "short": "La gentillesse survit à l’intelligence.",
+        "long": "Vous enseignez que la compassion est une action, pas seulement un sentiment."
+      },
+      {
+        "STT": "8",
+        "short": "Les mystères motivent un travail significatif.",
+        "long": "Votre adaptabilité coule comme l’eau, s’adaptant à tout ce que la vie exige."
+      },
+      {
+        "STT": "9",
+        "short": "Le repos révèle l'itinéraire.",
+        "long": "Votre créativité transforme l’émotion en art et les idées en magie."
+      },
+      {
+        "STT": "10",
+        "short": "La sensibilité détecte les raccourcis.",
+        "long": "Vos rêves sont les plans de l’avenir que vous souhaitez créer."
+      },
+      {
+        "STT": "11",
+        "short": "La mise au point douce aiguise l’intuition.",
+        "long": "Votre empathie vous permet de ressentir le monde d’une manière dont les autres ne peuvent pas le faire."
+      },
+      {
+        "STT": "12",
+        "short": "La tendresse est une force stratégique.",
+        "long": "Votre intuition vous guide même en l’absence de logique."
+      }
+    ]
+  }
+]

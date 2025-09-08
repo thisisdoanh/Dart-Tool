@@ -1,0 +1,782 @@
+[
+  {
+    "zodiac": "Koç burcu",
+    "items": [
+      {
+        "STT": "1",
+        "short": "Cesaretle önderlik et, sabırla geliştir.",
+        "long": "Özgüven, başarısızlıktan kaçınmakla değil, her düşüşten sonra ayağa kalkabileceğini bilerek ilerlemekle oluşur."
+      },
+      {
+        "STT": "2",
+        "short": "Küçük kıvılcımlar cesur yolculukların başlangıcıdır.",
+        "long": "Azminizin en ufak bir kıvılcımı bile kendinizde ve başkalarında bir değişim yangınını ateşleyebilir."
+      },
+      {
+        "STT": "3",
+        "short": "Önce harekete geç, sonra yolunu şekillendir.",
+        "long": "Her meydan okuma, cesaretinizin daha da güçlenmesi ve özgüveninizin daha da parlaması için açık bir davettir."
+      },
+      {
+        "STT": "4",
+        "short": "Cesur yürekler yaparak öğrenir.",
+        "long": "Sadece gücünüzle değil, başkalarının çıkmaz sokak olarak gördüğü yerlerde fırsatları görebilme vizyonuyla liderlik edin."
+      },
+      {
+        "STT": "5",
+        "short": "Odaklanılan yer enerjinin yükseldiği yerdir.",
+        "long": "Hayat, harekete geçenleri ödüllendirir; bugün var olmayan inanılmaz bir şeyin yarın var olmasına sebep olan kişileri."
+      },
+      {
+        "STT": "6",
+        "short": "Kendinizi hazır hissetmeden önce başlayın.",
+        "long": "Engeller, ne kadar becerikli ve amansız olduğunuzu ortaya koyan basit yollardır."
+      },
+      {
+        "STT": "7",
+        "short": "Korkuyu en sevdiğiniz öğretmeniniz yapın.",
+        "long": "Tutku sizi besler, ancak odaklanmanız sizi daha ileriye götürür; ikisini birleştirin ve imkansızın rutine dönüşmesini izleyin."
+      },
+      {
+        "STT": "8",
+        "short": "Doğrudanlık gizli kapıları açar.",
+        "long": "Dünya, önceden her cevabı bilmeye gerek kalmadan ilk adımı atmaya cesaret edenleri takip eder."
+      },
+      {
+        "STT": "9",
+        "short": "Cesaret küçük denemelerden büyür.",
+        "long": "Korku sana sınırlar fısıldadığında, sınırsız olduğunu ilan eden eylemlerle cevap ver."
+      },
+      {
+        "STT": "10",
+        "short": "Dürtüyü niyete dönüştürün.",
+        "long": "Sen harekete geçmeye ilham vermek, cesaretin bulaşıcı olduğunu ve ivmenin bir seçim olduğunu kanıtlamak için doğdun."
+      },
+      {
+        "STT": "11",
+        "short": "Hızlı hareket et, nazikçe iyileş.",
+        "long": "Cesaretli ruhunuz asla sırada beklemek için yaratılmadı; öne çıkın, kendi yolunuzu yaratın ve korkusuz bir niyetle liderlik edin."
+      },
+      {
+        "STT": "12",
+        "short": "Ateşin parlaması için bir amaca ihtiyacı vardır.",
+        "long": "Enerjiniz bir armağandır; onu, hiç kimsenin başlamaya cesaret edemediği yerde çığır açmak için kullanın."
+      }
+    ]
+  },
+  {
+    "zodiac": "Boğa burcu",
+    "items": [
+      {
+        "STT": "1",
+        "short": "Cesaretinizi besleyen bir konfor yaratın.",
+        "long": "Gürültülü bir dünyada bile, sessiz tutarlılığınız her türlü boş vaatten daha yüksek sesle konuşur."
+      },
+      {
+        "STT": "2",
+        "short": "Kaliteyi seçin, sınırları koruyun.",
+        "long": "Yaptığınız her seçim, kendinizden daha büyük bir şeyin temelini oluşturur ve bu sizin mirasınızdır."
+      },
+      {
+        "STT": "3",
+        "short": "Kararlı ol ve köklerinin seni tutmasına izin ver.",
+        "long": "İstikrar sizin süper gücünüzdür; yavaş ve dikkatli adımların sizi herhangi bir pervasız koşunun yapabileceğinden daha ileriye götüreceğine güvenin."
+      },
+      {
+        "STT": "4",
+        "short": "Topraklanmış kalpler ağır hayaller taşırlar.",
+        "long": "Sizin için başarı hızla ilgili değil, uzun yıllar saklayabileceğiniz bir şey ortaya çıkarmakla ilgilidir."
+      },
+      {
+        "STT": "5",
+        "short": "Sabır güzelliği pratikleştirir.",
+        "long": "Hayatlarınızı, hayallerinizi ve geleceklerinizi tuğla tuğla inşa edersiniz ve bunları bir ömür boyu sürdürecek sabra sahip olursunuz."
+      },
+      {
+        "STT": "6",
+        "short": "Önce barışı koruyun, sonra ilerlemeyi takip edin.",
+        "long": "Güzelliğin dayanıklılıkla birleştiğinde en iyi sonucu verdiğini biliyorsunuz; yarattığınız şey zamanın testinden geçecektir."
+      },
+      {
+        "STT": "7",
+        "short": "Sessiz çaba, güce dönüşür.",
+        "long": "Başkalarına gerçek lüksün gönül rahatlığı ve kim olduğunuzu bilmenin verdiği rahatlık olduğunu hatırlatırsınız."
+      },
+      {
+        "STT": "8",
+        "short": "Yavaş değişimler en uzun süre kalıcı olur.",
+        "long": "Dünyaya sabrın beklemek olmadığını, sonuç inkar edilemez olana kadar sessizce çalışmak olduğunu öğretiyorsunuz."
+      },
+      {
+        "STT": "9",
+        "short": "Yumuşak ısrarcılık taşı yeniden şekillendirir.",
+        "long": "Sakin varlığınız, hem kendinizde hem de çevrenizdekilerde fırtınaları demirleme gücüne sahiptir."
+      },
+      {
+        "STT": "10",
+        "short": "İstikrar cesur bir tercihtir.",
+        "long": "Kararlılığınız, onu besleyecek yeterli zaman verildiğinde her \"belki\"yi \"kesinlikle\"ye dönüştürür."
+      },
+      {
+        "STT": "11",
+        "short": "Sabit adımlar ani sprintlerden daha etkilidir.",
+        "long": "Sadakatin, insanların ekildikleri yerde kök salıp çiçek açacak kadar güvende hissetmelerini sağlar."
+      },
+      {
+        "STT": "12",
+        "short": "Değer, tutarlı bakımla artar.",
+        "long": "Çoğu insanın nefes alamayacağı kadar hızlı değişen bir dünyada, istikrarınız bir hediyedir."
+      }
+    ]
+  },
+  {
+    "zodiac": "İkizler burcu",
+    "items": [
+      {
+        "STT": "1",
+        "short": "Amacınızı değil, açınızı değiştirin.",
+        "long": "Konuşmak sizin zanaatınızdır; her kelimeyle anlayışa ve bağlantıya kapılar açarsınız."
+      },
+      {
+        "STT": "2",
+        "short": "Konuşma düşünceyi hareket ettirir.",
+        "long": "Seninle her sohbet bir maceradır ve bu nadir ve kıymetli bir hediyedir."
+      },
+      {
+        "STT": "3",
+        "short": "Merak, beklenmedik noktaları birleştirir.",
+        "long": "Çeşitlilik sizi besler; her yeni deneyim, kendiniz hakkında yazdığınız hikayenin yeni bir sayfasıdır."
+      },
+      {
+        "STT": "4",
+        "short": "Esneklik odaklanmış özgürlüktür.",
+        "long": "Uyum yeteneğinin bir zekâ türü olduğunun, girdiğiniz her ortamda başarılı olabildiğinizin kanıtısınız."
+      },
+      {
+        "STT": "5",
+        "short": "Fikirlerin kafese değil havaya ihtiyacı vardır.",
+        "long": "Başka türlü asla tanışamayacak insanları birbirine bağlayarak, paylaşılan fikirlerin ipliklerinden topluluklar oluşturuyorsunuz."
+      },
+      {
+        "STT": "6",
+        "short": "Bir kere öğreterek iki kere öğrenin.",
+        "long": "Dünyaya bilginin saklanmak için değil, paylaşılmak için olduğunu hatırlatıyorsunuz."
+      },
+      {
+        "STT": "7",
+        "short": "Hafif düşünceler ağır günleri kaldırır.",
+        "long": "İnsanlara öğrenmenin en iyi yolunun, zamanla cevaplar değişse bile soru sormaya devam etmek olduğunu öğretiyorsunuz."
+      },
+      {
+        "STT": "8",
+        "short": "Sorular içgörüye giden köprülerdir.",
+        "long": "Değişimi fırsata dönüştüren kişi, sorunun adını bile koyamıyor."
+      },
+      {
+        "STT": "9",
+        "short": "Nazikçe konuş, cesurca düzenle.",
+        "long": "Çekiciliğiniz sadece söylediklerinizde değil, aynı zamanda gerçek bir merakla dinleyişinizdedir."
+      },
+      {
+        "STT": "10",
+        "short": "Daha net görmek için şerit değiştirin.",
+        "long": "Yaratıcılığınız sadece kalıpların dışında düşünmekle kalmaz; kalıpların neden var olduğunu da sorgular."
+      },
+      {
+        "STT": "11",
+        "short": "Çeşitlilik bilgeliği canlı tutar.",
+        "long": "İkili yapınız bir kusur değil, başkalarının ancak hayal edebileceği olasılıkların bir yelpazesidir."
+      },
+      {
+        "STT": "12",
+        "short": "Kelimeler dolaşabilir ve yine de ulaşabilir.",
+        "long": "Zihniniz şimşek gibi hareket eder ve tanıştığınız herkeste merak uyandıran fikirler ortaya çıkarır."
+      }
+    ]
+  },
+  {
+    "zodiac": "Kanser",
+    "items": [
+      {
+        "STT": "1",
+        "short": "Sınırlar sevginin nefes almasını sağlar.",
+        "long": "Verdiğiniz teselli, paylaştığınız tavsiyeler kadar önemlidir."
+      },
+      {
+        "STT": "2",
+        "short": "Derinden önemse, hafif taşı.",
+        "long": "Derinden hissediyorsunuz ve empatinin, duyguların çoğu zaman bir kenara itildiği bir dünyada bir süper güç olduğunu anlıyorsunuz."
+      },
+      {
+        "STT": "3",
+        "short": "Duygular akıcı bir rehberliktir.",
+        "long": "Güvenin yavaş yavaş oluştuğunu ama saygıyla ele alındığında sonsuza kadar sürebileceğini biliyorsunuz."
+      },
+      {
+        "STT": "4",
+        "short": "Yumuşaklık görünmeyen yerleri onarır.",
+        "long": "Boğmadan korursun, koşulsuz seversin ve talep etmeden yönlendirirsin."
+      },
+      {
+        "STT": "5",
+        "short": "Sıkı tut, gevşek tut.",
+        "long": "Aşkın en sessiz halinin çoğu zaman en güçlü şey olduğunu kanıtlıyorsun."
+      },
+      {
+        "STT": "6",
+        "short": "Ev, iyileştiğiniz her yerdir.",
+        "long": "Dünyaya, kırılganlığın bir zayıflık değil, bir köprü olduğunu hatırlatıyorsunuz."
+      },
+      {
+        "STT": "7",
+        "short": "Saklamak istediklerinizi besleyin.",
+        "long": "Başkalarına değer vermenin öncelikle kendinize değer vermekle başladığını anlıyorsunuz."
+      },
+      {
+        "STT": "8",
+        "short": "Barışı bir söz gibi koruyun.",
+        "long": "İlginiz, başkalarının buna ihtiyaç duyduğunu fark etmeseler bile onları koruyan sessiz bir güçtür."
+      },
+      {
+        "STT": "9",
+        "short": "Dinlenmek sorumlu bir cesarettir.",
+        "long": "Eviniz, ister fiziksel ister duygusal olsun, içeri girme şansına sahip olanlar için bir sığınaktır."
+      },
+      {
+        "STT": "10",
+        "short": "Kökler yönünüzü hatırlar.",
+        "long": "Sezgileriniz, başkaları resmin tamamını görmeden çok önce durumları okur."
+      },
+      {
+        "STT": "11",
+        "short": "Duyarlılık stratejik netliktir.",
+        "long": "Sadakatiniz, en şiddetli fırtınalarda bile ilişkileri sağlam tutar."
+      },
+      {
+        "STT": "12",
+        "short": "Yumuşaklık sağlam bir sığınaktır.",
+        "long": "Varlığınız, bilmediğiniz mekanları ait olduğunuz yerlere dönüştürüyor."
+      }
+    ]
+  },
+  {
+    "zodiac": "Aslan",
+    "items": [
+      {
+        "STT": "1",
+        "short": "Cüret hesap verebilirliği gerektirir.",
+        "long": "Başkasının gününü aydınlattığınızı bilmenin sevinciyle kıyaslandığında, tanınmak pek bir şey ifade etmez."
+      },
+      {
+        "STT": "2",
+        "short": "Cesaret disiplinli bir ışıktır.",
+        "long": "Bir şeye inandığınızda, onu gerçekleştirmek için tüm kalbinizi ortaya koyarsınız."
+      },
+      {
+        "STT": "3",
+        "short": "Cesaret, ortaya çıkmaktır.",
+        "long": "Başkalarına mükemmeliyetinizle değil, olduğunuz gibi görünme cesaretini göstererek ilham verirsiniz."
+      },
+      {
+        "STT": "4",
+        "short": "Başkalarını kutlayarak kendinizi geliştirin.",
+        "long": "Kendinize güvenerek liderlik edersiniz, ancak başkalarını da kendinizle birlikte yukarı kaldırdığınızda en iyi liderliği yaparsınız."
+      },
+      {
+        "STT": "5",
+        "short": "Güven, eylem halindeki nezakettir.",
+        "long": "Başkalarına inanarak onları daha cesur hale getirirsiniz."
+      },
+      {
+        "STT": "6",
+        "short": "İyi işlerden altın parlar.",
+        "long": "Liderliğin rehberlik etmek kadar hizmet etmekle de ilgili olduğunu kanıtlıyorsun."
+      },
+      {
+        "STT": "7",
+        "short": "Yüksek sesle önderlik et, daha yüksek sesle dinle.",
+        "long": "İnsanlara kendini ifade etmenin bir ayrıcalık değil, bir hak olduğunu hatırlatıyorsunuz."
+      },
+      {
+        "STT": "8",
+        "short": "Amaç önderlik ettiğinde gurur uğuldar.",
+        "long": "Gerçek gücün yüksek sesle değil, nezaketle olduğunu anlarsınız."
+      },
+      {
+        "STT": "9",
+        "short": "İlginizi cömertçe paylaşın.",
+        "long": "Cömertliğiniz sizi çekici kılıyor; insanlar sadece sizin yanınızda olduklarında bile kendilerini değerli hissediyorlar."
+      },
+      {
+        "STT": "10",
+        "short": "Başkalarının görmesine yardımcı olmak için parlayın.",
+        "long": "Işığınız sadece parlamakla kalmaz; aynı zamanda ısıtır, ilham verir ve başkalarını kendi gölgelerinden çıkarır."
+      },
+      {
+        "STT": "11",
+        "short": "Sıcaklık, güçten daha uzun süre kazanır.",
+        "long": "Tutkunuz sıradan anları bile kutlamaya dönüştürüyor."
+      },
+      {
+        "STT": "12",
+        "short": "Kükremeniz aynı zamanda güven de verebilir.",
+        "long": "Gururunuz, bir şeyi dürüstlükle başardığınızda en güçlü halini alır."
+      }
+    ]
+  },
+  {
+    "zodiac": "Başak",
+    "items": [
+      {
+        "STT": "1",
+        "short": "Bakım, görebileceğiniz bir zanaattır.",
+        "long": "Kaosu berraklığa dönüştürmekten tatmin duyarsınız."
+      },
+      {
+        "STT": "2",
+        "short": "Netlik en nazik araçtır.",
+        "long": "Başkalarının ilerlemenin küçük, tutarlı iyileştirmeler üzerine kurulu olduğunu görmelerine yardımcı olursunuz."
+      },
+      {
+        "STT": "3",
+        "short": "Sonucu detaylar belirler.",
+        "long": "Kendinizi yüksek standartlara bağlı tutuyorsunuz çünkü onları karşılayabileceğinizi biliyorsunuz."
+      },
+      {
+        "STT": "4",
+        "short": "Yarını kolaylaştırmak için bugünden düzenleme yapın.",
+        "long": "Hassasiyet ve şefkatin bir arada var olabileceğini kanıtlıyorsun."
+      },
+      {
+        "STT": "5",
+        "short": "Dürüst geri bildirim, potansiyeli onurlandırır.",
+        "long": "Dünyaya hazırlığın bir sevgi eylemi olduğunu hatırlatıyorsunuz."
+      },
+      {
+        "STT": "6",
+        "short": "Yavaşça geliştir, büyük ölçüde sürdür.",
+        "long": "Başkalarının gözden kaçırdıklarını görür ve bunu çevrenizdeki herkesin hayatını kolaylaştırmak için kullanırsınız."
+      },
+      {
+        "STT": "7",
+        "short": "Düzen zamana karşı nezakettir.",
+        "long": "Örgütlenmenin kılık değiştirmiş bir özgürlük olduğunu anlıyorsunuz."
+      },
+      {
+        "STT": "8",
+        "short": "Mükemmellik sabırlı bir uygulamadır.",
+        "long": "Detaylara gösterdiğiniz özen, iyi işleri olağanüstü sonuçlara dönüştürüyor."
+      },
+      {
+        "STT": "9",
+        "short": "Kesinlik ilerlemeyi barışçıl kılar.",
+        "long": "Özeniniz, en önemli olanı iyileştirme, geliştirme ve mükemmelleştirme şeklinizde kendini gösterir."
+      },
+      {
+        "STT": "10",
+        "short": "Gürültüyü azaltın, anlamı ortaya çıkarın.",
+        "long": "Süreçte gösterdiğiniz sabır, beklemeye değer sonuçlar doğuracaktır."
+      },
+      {
+        "STT": "11",
+        "short": "Küçük düzeltmeler büyük gelecekler yaratır.",
+        "long": "Pratikliğiniz, hayaller ile gerçekler arasındaki dengeyi sağlar."
+      },
+      {
+        "STT": "12",
+        "short": "Sistemler gelecekteki enerjiyi korur.",
+        "long": "Güvenilirliğiniz sizi her türlü grup veya projede sessiz bir destekçi haline getirir."
+      }
+    ]
+  },
+  {
+    "zodiac": "Terazi",
+    "items": [
+      {
+        "STT": "1",
+        "short": "Anlaşmalar cesareti bir arada tutar.",
+        "long": "Zarafetin sadece dış görünüşten değil, nezaketten geldiğine inanıyorsunuz."
+      },
+      {
+        "STT": "2",
+        "short": "Denge pasif değil, aktiftir.",
+        "long": "Başkalarının aynı hikayenin farklı yönlerini görmesine yardımcı olursunuz."
+      },
+      {
+        "STT": "3",
+        "short": "Güzellik empatiyle başlar.",
+        "long": "Başkalarına birbirlerine karşı değil, birlikte çalışmaları için ilham verirsiniz."
+      },
+      {
+        "STT": "4",
+        "short": "Adaleti seç, sonra tekrar seç.",
+        "long": "Gerçek bağın konuşmak kadar dinlemekten de geçtiğini biliyorsunuz."
+      },
+      {
+        "STT": "5",
+        "short": "Uzlaşma, kendini silme değil.",
+        "long": "Barışın bulunmayacağını, inşa edileceğini kanıtlıyorsun."
+      },
+      {
+        "STT": "6",
+        "short": "Diplomasi acı gerçekleri şekillendirir.",
+        "long": "Dünyaya adaletin aynı olmak değil, her bireyin gerçekten neye ihtiyaç duyduğunu anlamak olduğunu hatırlatıyorsunuz."
+      },
+      {
+        "STT": "7",
+        "short": "Zarif seçimler güven kazandırır.",
+        "long": "Güzelliği dengede görüyorsunuz ve gittiğiniz her yerde onu yaratmak için çalışıyorsunuz."
+      },
+      {
+        "STT": "8",
+        "short": "Yumuşaklık yine de sert olabilir.",
+        "long": "Uzlaşmanın zayıflık değil, bilgelik olduğunu anlıyorsunuz."
+      },
+      {
+        "STT": "9",
+        "short": "İyi sınırlardan lütuf doğar.",
+        "long": "Diplomasi, gergin anları büyüme fırsatlarına dönüştürebilir."
+      },
+      {
+        "STT": "10",
+        "short": "Uyum, dürüst kenarlara ihtiyaç duyar.",
+        "long": "Senin yeteneğin, başkalarının sadece çatışma gördüğü yerde uyumu bulmaktır."
+      },
+      {
+        "STT": "11",
+        "short": "Ortadaki müziği dinleyin.",
+        "long": "Konuşmadan önce bile varlığınız bir odayı sakinleştirebilir."
+      },
+      {
+        "STT": "12",
+        "short": "Paylaşılan zaferler daha uzun ömürlüdür.",
+        "long": "Adalet duygunuz sizi her türlü tartışmada güvenilir bir ses haline getiriyor."
+      }
+    ]
+  },
+  {
+    "zodiac": "Akrep",
+    "items": [
+      {
+        "STT": "1",
+        "short": "Cesaret zırhsız gerçektir.",
+        "long": "Büyümek için hayatın karanlık yönleriyle yüzleşmekten korkmuyorsunuz."
+      },
+      {
+        "STT": "2",
+        "short": "Derinlik, bağlılığı kalıcı kılar.",
+        "long": "Başkalarının bozuk olarak gördüğü şeylerde bile potansiyel görebilirsiniz."
+      },
+      {
+        "STT": "3",
+        "short": "Korunan kalpler yine de parlayabilir.",
+        "long": "Başkalarına tutku ve amaçla yaşama konusunda ilham veriyorsunuz."
+      },
+      {
+        "STT": "4",
+        "short": "Yoğunluğun güvenli kaplara ihtiyacı vardır.",
+        "long": "Sevdiklerinizi büyük bir bağlılıkla korursunuz."
+      },
+      {
+        "STT": "5",
+        "short": "Sezgi, zihnin unuttuğunu hatırlar.",
+        "long": "Güç ve duyarlılığın bir arada olabileceğini kanıtlıyorsun."
+      },
+      {
+        "STT": "6",
+        "short": "Sadakat korkusuz dürüstlüktür.",
+        "long": "Sonların aslında kılık değiştirmiş dönüşümler olduğunu anlıyorsunuz."
+      },
+      {
+        "STT": "7",
+        "short": "Saplantı yönlendirilince gelişir.",
+        "long": "Gerçek yakınlığın kökeninin kırılganlık olduğunu anlarsınız."
+      },
+      {
+        "STT": "8",
+        "short": "Sessiz güç dağları yerinden oynatır.",
+        "long": "Her şeyden önce sadakate değer verirsiniz ve güven kazanıldığında bunu tereddüt etmeden verirsiniz."
+      },
+      {
+        "STT": "9",
+        "short": "Sırlar güneş ışığında küçülür.",
+        "long": "Derinliğiniz gücünüzdür; başkaları sadece yüzeyin altını görürken siz yüzeyin altını görürsünüz."
+      },
+      {
+        "STT": "10",
+        "short": "Hayatta kalmak için deri değiştirirler.",
+        "long": "Yüreğiniz kararlı olduğunda kararlılığınız sizi durdurulamaz kılar."
+      },
+      {
+        "STT": "11",
+        "short": "Zamanın etkisiyle değiş ya da sürüklen.",
+        "long": "Yoğunluğunuz durumları dönüştürebilir ve en çok ihtiyaç duyulan yerde değişime ilham verebilir."
+      },
+      {
+        "STT": "12",
+        "short": "Güven yavaş ve kutsal bir şekilde inşa edilir.",
+        "long": "Varlığınız, kendinizden ve başkalarından dürüstlük talep eder."
+      }
+    ]
+  },
+  {
+    "zodiac": "Yay",
+    "items": [
+      {
+        "STT": "1",
+        "short": "Macera disiplinli bir iyimserliktir.",
+        "long": "Özgürlüğün seçim kadar sorumlulukla da ilgili olduğuna inanıyorsunuz."
+      },
+      {
+        "STT": "2",
+        "short": "Daha cesur sorular sorun.",
+        "long": "Başkalarına konfor alanlarının ötesini keşfetmeleri için ilham veriyorsunuz."
+      },
+      {
+        "STT": "3",
+        "short": "Büyük resimler için küçük planlar gerekir.",
+        "long": "Fırsatları davet eden bir açıklıkla yaşarsınız."
+      },
+      {
+        "STT": "4",
+        "short": "Dürüstlük en uzağa ulaşır.",
+        "long": "Umut etmenin bir cesaret biçimi olduğunu kanıtlıyorsun."
+      },
+      {
+        "STT": "5",
+        "short": "Yol tarifi kalkıştan sonra ortaya çıkar.",
+        "long": "İnsanlara maceranın sadece seyahat olmadığını, bir zihniyet meselesi olduğunu hatırlatıyorsunuz."
+      },
+      {
+        "STT": "6",
+        "short": "Özgürlük, sorumluluğa saygı duyar.",
+        "long": "Her sonu kovalanmaya değer yeni bir başlangıç ​​olarak görüyorsun."
+      },
+      {
+        "STT": "7",
+        "short": "Umut, planlandığı zaman işe yarar.",
+        "long": "Başkalarına büyümenin bilinmeyeni kucaklamaktan geldiğini öğretirsiniz."
+      },
+      {
+        "STT": "8",
+        "short": "Ufuklar tevazu ile genişler.",
+        "long": "Maceracı ruhunuz çevrenizdeki herkesin hayatını zenginleştiriyor."
+      },
+      {
+        "STT": "9",
+        "short": "Neşe hareketli bir hedeftir.",
+        "long": "Merakınız bilgeliğinizi besler ve hayatı sonsuz derecede ilginç kılar."
+      },
+      {
+        "STT": "10",
+        "short": "Hafifçe gül, derinden öğren.",
+        "long": "Dürüstlüğünüz, cesur olsa da, temelinde özen yatıyor."
+      },
+      {
+        "STT": "11",
+        "short": "Riski düşüncesizce değil, nazikçe alın.",
+        "long": "Gülüşünüz, yolculuğun vazgeçilmez bir parçasının neşe olduğunun hatırlatıcısıdır."
+      },
+      {
+        "STT": "12",
+        "short": "Hayranlığı keskinleştirmek için gezinin.",
+        "long": "İyimserliğiniz, şüphenin kapalı tutacağı kapıları açar."
+      }
+    ]
+  },
+  {
+    "zodiac": "Oğlak",
+    "items": [
+      {
+        "STT": "1",
+        "short": "Hırs, tutarlı çabayı ödüllendirir.",
+        "long": "Sen, sıkı çalışmanın kendine has bir büyüsü olduğunun kanıtısın."
+      },
+      {
+        "STT": "2",
+        "short": "Sınırlar ilerlemeyi öngörülebilir kılar.",
+        "long": "Sadece kendiniz için değil, size güvenen herkes için de güvenlik yaratırsınız."
+      },
+      {
+        "STT": "3",
+        "short": "Merdiven inşa edin, kaide değil.",
+        "long": "Yapıda güç, planlamada netlik bulursunuz."
+      },
+      {
+        "STT": "4",
+        "short": "Güçlü durmak için yavaş tırmanın.",
+        "long": "Baskı altında odaklanma yeteneğinizle başkalarına ilham veriyorsunuz."
+      },
+      {
+        "STT": "5",
+        "short": "Disiplin hayallerinizi korur.",
+        "long": "Uzun vadeli hedeflerin günlük alışkanlıklar üzerine kurulu olduğunu biliyorsunuz."
+      },
+      {
+        "STT": "6",
+        "short": "Önce güveni kazanın, sonra koruyun.",
+        "long": "Uzun vadede tutarlılığın yoğunluktan daha önemli olduğunu dünyaya hatırlatıyorsunuz."
+      },
+      {
+        "STT": "7",
+        "short": "Dayanıklılık coşkudan daha önemlidir.",
+        "long": "Kolay olduğu için değil, doğru olduğu için sorumluluk alırsınız."
+      },
+      {
+        "STT": "8",
+        "short": "Yeteneğin başladığı işi odaklanmak bitirir.",
+        "long": "Gerçek başarının aceleyle değil, sürdürülebilir olarak elde edildiğini anlıyorsunuz."
+      },
+      {
+        "STT": "9",
+        "short": "Miras, günlük adımlarla büyür.",
+        "long": "Hırsınız istikrarlı ve amaçlıdır."
+      },
+      {
+        "STT": "10",
+        "short": "Planlar kendinize verdiğiniz sözlerdir.",
+        "long": "Disiplininiz hayalleri adım adım gerçeğe dönüştürür."
+      },
+      {
+        "STT": "11",
+        "short": "Güvenilirlik nadir bir zekâdır.",
+        "long": "Süreçteki sabrınız kalıcı sonuçlar yaratır."
+      },
+      {
+        "STT": "12",
+        "short": "Yapı cesareti serbest bırakır.",
+        "long": "Dayanıklılığınız, azmin değerini bilmenizden gelir."
+      }
+    ]
+  },
+  {
+    "zodiac": "Kova",
+    "items": [
+      {
+        "STT": "1",
+        "short": "Bağlantı gerçek teknolojidir.",
+        "long": "Özgün olmak anlamına geliyorsa, farklı olmaktan korkmazsınız."
+      },
+      {
+        "STT": "2",
+        "short": "Farklılık yine de güvenilir olabilir.",
+        "long": "Yeniliğin ancak topluma fayda sağladığında değerli olduğuna inanıyorsunuz."
+      },
+      {
+        "STT": "3",
+        "short": "Empati inovasyonu ölçeklendirir.",
+        "long": "Statükoya meydan okuyan fikirleri savunuyorsunuz."
+      },
+      {
+        "STT": "4",
+        "short": "Fikirler değişimin prototipleridir.",
+        "long": "Birbirinden dünyalar kadar uzak görünen insanlar ve fikirler arasında bağlantılar yaratırsınız."
+      },
+      {
+        "STT": "5",
+        "short": "Yumuşakça icat et, cömertçe dahil et.",
+        "long": "Gerçek ilerlemenin zaman ve işbirliği gerektirdiğini biliyorsunuz."
+      },
+      {
+        "STT": "6",
+        "short": "İyi niyetli isyancılar geleceği yeniden tasarlıyor.",
+        "long": "Zekanın ve empatinin güçlü bir ikili olduğunu kanıtlıyorsun."
+      },
+      {
+        "STT": "7",
+        "short": "Özgünlük topluma hizmet eder.",
+        "long": "Bir kişinin birçok kişiyi etkileyebileceğini göstererek değişimi tetiklersiniz."
+      },
+      {
+        "STT": "8",
+        "short": "İlerleme sabırlı pilotlara ihtiyaç duyar.",
+        "long": "Şefkatiniz yaratıcılığınızı anlamlı kılar."
+      },
+      {
+        "STT": "9",
+        "short": "Kuralları sorgula, prensiplerini koru.",
+        "long": "Bağımsızlığınız başkalarına öz güvenin değerini gösterir."
+      },
+      {
+        "STT": "10",
+        "short": "Krediyi paylaşın, etkiyi çoğaltın.",
+        "long": "Görüşleriniz çoğu zaman zamanından önce gelir."
+      },
+      {
+        "STT": "11",
+        "short": "Geniş düşün, akıllıca hareket et.",
+        "long": "Özgünlüğünüz, başkalarını farklı düşünmeye teşvik ediyor."
+      },
+      {
+        "STT": "12",
+        "short": "Vizyon, önceden sorumluluktur.",
+        "long": "Başkalarının sınırlamalar gördüğü yerde sizin vizyonunuz olasılıkları görür."
+      }
+    ]
+  },
+  {
+    "zodiac": "Balık",
+    "items": [
+      {
+        "STT": "1",
+        "short": "Sanat sessiz sorunları çözer.",
+        "long": "En küçük anlarda bile anlam buluyorsunuz."
+      },
+      {
+        "STT": "2",
+        "short": "Yavaşça inan, istikrarlı bir şekilde inşa et.",
+        "long": "Sadece tavsiye ile değil, anlayışla iyileşirsiniz."
+      },
+      {
+        "STT": "3",
+        "short": "Hayaller yarının tasarımlarını çizer.",
+        "long": "Başkalarına, görebildiklerinin ötesindeki olasılıklara inanmaları için ilham veriyorsunuz."
+      },
+      {
+        "STT": "4",
+        "short": "Etrafından ak, zorla geçme.",
+        "long": "Hayal gücünün gerçek değişimin gücü olduğunu kanıtlıyorsun."
+      },
+      {
+        "STT": "5",
+        "short": "Affetmek geleceğinizi özgürleştirir.",
+        "long": "İnsanlara yumuşaklığın bir güç olduğunu hatırlatıyorsunuz."
+      },
+      {
+        "STT": "6",
+        "short": "Hayal gücü pratik şefkattir.",
+        "long": "Çoğu kişinin gözden kaçırdığı yerlerde güzellikler görüyorsunuz."
+      },
+      {
+        "STT": "7",
+        "short": "Nezaket, zekâdan daha uzun ömürlüdür.",
+        "long": "Şefkatin bir duygu değil, bir eylem olduğunu öğretiyorsunuz."
+      },
+      {
+        "STT": "8",
+        "short": "Gizemler anlamlı çalışmaları motive eder.",
+        "long": "Uyum yeteneğiniz su gibi akıp gidiyor, hayatın gerektirdiği her şeye uyum sağlıyor."
+      },
+      {
+        "STT": "9",
+        "short": "Dinlenmek rotayı ortaya çıkarır.",
+        "long": "Yaratıcılığınız duyguyu sanata, fikirleri sihire dönüştürüyor."
+      },
+      {
+        "STT": "10",
+        "short": "Hassasiyet duyuları kısayollara dönüştürür.",
+        "long": "Hayalleriniz, yaratmak istediğiniz geleceğin planları gibidir."
+      },
+      {
+        "STT": "11",
+        "short": "Yumuşak odaklanma sezgiyi keskinleştirir.",
+        "long": "Empatiniz, dünyayı başkalarının hissedemediği şekilde hissetmenizi sağlar."
+      },
+      {
+        "STT": "12",
+        "short": "Şefkat stratejik güçtür.",
+        "long": "Mantığınızın olmadığı durumlarda bile sezgileriniz sizi yönlendirir."
+      }
+    ]
+  }
+]

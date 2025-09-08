@@ -1,0 +1,782 @@
+[
+  {
+    "zodiac": "Aries",
+    "items": [
+      {
+        "STT": "1",
+        "short": "Pimpin dengan keberanian, sempurnakan dengan kesabaran.",
+        "long": "Kepercayaan diri tumbuh bukan dari menghindari kegagalan, tetapi dari terus maju sambil mengetahui Anda mampu bangkit setelah setiap kegagalan."
+      },
+      {
+        "STT": "2",
+        "short": "Percikan kecil memulai perjalanan yang berani.",
+        "long": "Bahkan percikan terkecil dari tekad Anda dapat menyalakan api perubahan dalam diri Anda dan orang lain."
+      },
+      {
+        "STT": "3",
+        "short": "Bertindak dahulu, baru bentuk jalannya.",
+        "long": "Setiap tantangan merupakan undangan terbuka agar keberanian Anda tumbuh lebih kuat dan kepercayaan diri Anda semakin bersinar."
+      },
+      {
+        "STT": "4",
+        "short": "Hati yang berani belajar dengan melakukan.",
+        "long": "Memimpin bukan hanya dengan kekuatan, tetapi dengan visi untuk melihat peluang di mana orang lain melihat jalan buntu."
+      },
+      {
+        "STT": "5",
+        "short": "Energi meningkat saat fokus tertuju.",
+        "long": "Hidup memberi penghargaan kepada mereka yang bertindak — jadilah alasan munculnya sesuatu yang luar biasa besok, yang sebelumnya tidak ada hari ini."
+      },
+      {
+        "STT": "6",
+        "short": "Mulailah sebelum Anda merasa siap.",
+        "long": "Rintangan hanyalah jalan memutar yang menunjukkan betapa banyak akal dan pantang menyerahnya Anda."
+      },
+      {
+        "STT": "7",
+        "short": "Jadikan rasa takut sebagai guru favoritmu.",
+        "long": "Gairah memacu Anda, tetapi fokus akan membawa Anda lebih jauh — padukan keduanya dan saksikan hal yang mustahil menjadi rutinitas."
+      },
+      {
+        "STT": "8",
+        "short": "Keterusterangan membersihkan pintu-pintu tersembunyi.",
+        "long": "Dunia mengikuti mereka yang berani mengambil langkah pertama tanpa memerlukan setiap jawaban terlebih dahulu."
+      },
+      {
+        "STT": "9",
+        "short": "Keberanian tumbuh dari percobaan kecil.",
+        "long": "Ketika ketakutan membisikkan batasan, jawablah dengan tindakan yang menyatakan Anda tidak terbatas."
+      },
+      {
+        "STT": "10",
+        "short": "Ubah impuls menjadi niat.",
+        "long": "Anda dilahirkan untuk menginspirasi tindakan, untuk membuktikan bahwa keberanian itu menular dan momentum adalah sebuah pilihan."
+      },
+      {
+        "STT": "11",
+        "short": "Bergerak cepat, perbaiki dengan baik.",
+        "long": "Semangat berani Anda tidak pernah dimaksudkan untuk menunggu dalam antrean — melangkah maju, ciptakan jalan Anda sendiri, dan pimpin dengan niat yang tak kenal takut."
+      },
+      {
+        "STT": "12",
+        "short": "Api butuh tujuan untuk bersinar.",
+        "long": "Energi Anda adalah anugerah — gunakanlah untuk merintis jalan di tempat yang tidak berani dilakukan orang lain."
+      }
+    ]
+  },
+  {
+    "zodiac": "Taurus",
+    "items": [
+      {
+        "STT": "1",
+        "short": "Bangun kenyamanan yang memicu keberanian.",
+        "long": "Bahkan di dunia yang bising, konsistensi Anda yang tenang berbicara lebih keras daripada janji kosong apa pun."
+      },
+      {
+        "STT": "2",
+        "short": "Pilih kualitas, hormati batasan.",
+        "long": "Setiap pilihan yang Anda buat membangun fondasi untuk sesuatu yang lebih besar dari diri Anda, dan itulah warisan Anda."
+      },
+      {
+        "STT": "3",
+        "short": "Berkomitmenlah dan biarkan akar menopangmu.",
+        "long": "Keteguhan adalah kekuatan super Anda — percayalah bahwa langkah yang lambat dan penuh pertimbangan akan membawa Anda lebih jauh daripada lari cepat yang gegabah."
+      },
+      {
+        "STT": "4",
+        "short": "Hati yang membumi membawa mimpi-mimpi yang berat.",
+        "long": "Kesuksesan bagi Anda bukanlah tentang kecepatan, tetapi tentang menciptakan sesuatu yang layak dipertahankan selama bertahun-tahun yang akan datang."
+      },
+      {
+        "STT": "5",
+        "short": "Kesabaran membuat keindahan menjadi praktis.",
+        "long": "Anda membangun kehidupan, impian, dan masa depan bata demi bata, dengan kesabaran untuk membuatnya bertahan seumur hidup."
+      },
+      {
+        "STT": "6",
+        "short": "Lindungi perdamaian, lalu kejar kemajuan.",
+        "long": "Anda tahu bahwa keindahan paling baik jika dipadukan dengan ketahanan — apa yang Anda ciptakan akan bertahan seiring berjalannya waktu."
+      },
+      {
+        "STT": "7",
+        "short": "Upaya yang tenang menghasilkan kekuatan.",
+        "long": "Anda mengingatkan orang lain bahwa kemewahan sejati adalah ketenangan pikiran dan kenyamanan mengetahui siapa Anda."
+      },
+      {
+        "STT": "8",
+        "short": "Perubahan yang lambat bertahan paling lama.",
+        "long": "Anda mengajarkan dunia bahwa kesabaran bukanlah menunggu — melainkan bekerja dengan tenang hingga hasilnya tak terbantahkan."
+      },
+      {
+        "STT": "9",
+        "short": "Ketahanan yang lembut membentuk kembali batu.",
+        "long": "Kehadiran Anda yang tenang memiliki kekuatan untuk meredakan badai, baik dalam diri Anda sendiri maupun orang-orang di sekitar Anda."
+      },
+      {
+        "STT": "10",
+        "short": "Stabilitas adalah pilihan yang berani.",
+        "long": "Tekad Anda mengubah setiap \"mungkin\" menjadi \"pasti\" ketika diberi cukup waktu untuk memupuknya."
+      },
+      {
+        "STT": "11",
+        "short": "Langkah yang mantap lebih bertahan daripada lari cepat yang tiba-tiba.",
+        "long": "Loyalitas Anda membuat orang merasa cukup aman untuk berakar dan berkembang di tempat mereka ditanam."
+      },
+      {
+        "STT": "12",
+        "short": "Nilai tumbuh dengan perawatan yang konsisten.",
+        "long": "Stabilitas Anda adalah anugerah di dunia yang berubah terlalu cepat hingga kebanyakan orang sulit bernapas."
+      }
+    ]
+  },
+  {
+    "zodiac": "Gemini",
+    "items": [
+      {
+        "STT": "1",
+        "short": "Ubahlah sudut pandangmu, bukan tujuanmu.",
+        "long": "Percakapan adalah keahlian Anda — dengan setiap kata, Anda membuka pintu menuju pemahaman dan koneksi."
+      },
+      {
+        "STT": "2",
+        "short": "Percakapan adalah menggerakkan pikiran.",
+        "long": "Setiap percakapan denganmu adalah sebuah petualangan, dan itu adalah hadiah yang langka dan berharga."
+      },
+      {
+        "STT": "3",
+        "short": "Rasa ingin tahu menghubungkan titik-titik yang tak terduga.",
+        "long": "Variasi memberi Anda bahan bakar — setiap pengalaman baru adalah halaman lain dalam cerita yang Anda tulis tentang diri Anda sendiri."
+      },
+      {
+        "STT": "4",
+        "short": "Fleksibilitas adalah kebebasan yang terfokus.",
+        "long": "Anda adalah bukti bahwa kemampuan beradaptasi adalah bentuk kecemerlangan, yang mampu berkembang di lingkungan apa pun yang Anda masuki."
+      },
+      {
+        "STT": "5",
+        "short": "Ide butuh udara, bukan kurungan.",
+        "long": "Anda menghubungkan orang-orang yang mungkin tidak akan pernah bertemu, menjalin komunitas dari jalinan ide-ide bersama."
+      },
+      {
+        "STT": "6",
+        "short": "Belajar dua kali dengan mengajar satu kali.",
+        "long": "Anda mengingatkan dunia bahwa pengetahuan dimaksudkan untuk dibagikan, bukan disimpan."
+      },
+      {
+        "STT": "7",
+        "short": "Pikiran yang ringan mengangkat hari-hari yang berat.",
+        "long": "Anda mengajarkan orang lain bahwa cara terbaik untuk belajar adalah dengan terus bertanya, meskipun jawabannya berubah seiring waktu."
+      },
+      {
+        "STT": "8",
+        "short": "Pertanyaan adalah jembatan menuju wawasan.",
+        "long": "Anda mengubah perubahan menjadi peluang lebih cepat daripada kebanyakan orang dapat menyebutkan masalahnya."
+      },
+      {
+        "STT": "9",
+        "short": "Berbicaralah dengan ramah, edit dengan berani.",
+        "long": "Pesona Anda tidak hanya terletak pada apa yang Anda katakan, tetapi juga pada cara Anda mendengarkan dengan rasa ingin tahu yang tulus."
+      },
+      {
+        "STT": "10",
+        "short": "Berpindah jalur agar dapat melihat lebih jelas.",
+        "long": "Kreativitas Anda tidak hanya berpikir di luar kotak — tetapi mempertanyakan mengapa kotak itu ada."
+      },
+      {
+        "STT": "11",
+        "short": "Keragaman menjaga kebijaksanaan tetap terjaga.",
+        "long": "Sifat ganda Anda bukanlah suatu kekurangan, melainkan spektrum kemungkinan yang hanya dapat diimpikan oleh orang lain."
+      },
+      {
+        "STT": "12",
+        "short": "Kata-kata dapat berkelana namun tetap sampai.",
+        "long": "Pikiran Anda bergerak bagaikan kilat, memicu ide-ide yang menggugah rasa ingin tahu setiap orang yang Anda temui."
+      }
+    ]
+  },
+  {
+    "zodiac": "Kanker",
+    "items": [
+      {
+        "STT": "1",
+        "short": "Batasan membuat cinta dapat bernapas.",
+        "long": "Kenyamanan yang Anda berikan sama pentingnya dengan nasihat yang Anda bagikan."
+      },
+      {
+        "STT": "2",
+        "short": "Peduli amat, bawa dengan ringan.",
+        "long": "Anda merasakannya secara mendalam, dan empati itu adalah kekuatan super di dunia yang sering kali mengabaikan emosi."
+      },
+      {
+        "STT": "3",
+        "short": "Perasaan adalah tuntunan yang lancar.",
+        "long": "Anda tahu bahwa kepercayaan dibangun secara perlahan tetapi dapat bertahan selamanya jika ditangani dengan rasa hormat."
+      },
+      {
+        "STT": "4",
+        "short": "Kelembutan memperbaiki tempat-tempat yang tak terlihat.",
+        "long": "Anda melindungi tanpa mengekang, mencintai tanpa syarat, dan membimbing tanpa menuntut."
+      },
+      {
+        "STT": "5",
+        "short": "Pegang erat, pegang longgar.",
+        "long": "Anda membuktikan bahwa cinta dalam bentuknya yang paling tenang seringkali merupakan yang paling kuat."
+      },
+      {
+        "STT": "6",
+        "short": "Rumah adalah tempat Anda menyembuhkan diri.",
+        "long": "Anda mengingatkan dunia bahwa kerentanan adalah jembatan, bukan kelemahan."
+      },
+      {
+        "STT": "7",
+        "short": "Rawatlah apa yang ingin Anda pertahankan.",
+        "long": "Anda memahami bahwa peduli terhadap orang lain dimulai dengan peduli terhadap diri sendiri terlebih dahulu."
+      },
+      {
+        "STT": "8",
+        "short": "Lindungi perdamaian seperti sebuah janji.",
+        "long": "Kepedulian Anda adalah kekuatan yang tersembunyi yang melindungi orang lain bahkan ketika mereka tidak menyadari bahwa mereka membutuhkannya."
+      },
+      {
+        "STT": "9",
+        "short": "Istirahat adalah keberanian yang bertanggung jawab.",
+        "long": "Rumah Anda — baik fisik maupun emosional — adalah tempat perlindungan bagi mereka yang cukup beruntung untuk diizinkan masuk."
+      },
+      {
+        "STT": "10",
+        "short": "Akar mengingat arahmu.",
+        "long": "Intuisi Anda membaca situasi jauh sebelum orang lain melihat gambaran lengkapnya."
+      },
+      {
+        "STT": "11",
+        "short": "Kepekaan adalah kejelasan strategis.",
+        "long": "Kesetiaan Anda menjaga hubungan tetap stabil bahkan melalui badai yang paling dahsyat."
+      },
+      {
+        "STT": "12",
+        "short": "Kelembutan adalah tempat berlindung yang kokoh.",
+        "long": "Kehadiran Anda mengubah tempat yang asing menjadi tempat yang nyaman."
+      }
+    ]
+  },
+  {
+    "zodiac": "Leo",
+    "items": [
+      {
+        "STT": "1",
+        "short": "Audacity butuh akuntabilitas.",
+        "long": "Pengakuan tidak ada artinya dibandingkan dengan kebahagiaan karena mengetahui Anda membuat hari orang lain lebih cerah."
+      },
+      {
+        "STT": "2",
+        "short": "Keberanian adalah cahaya yang disiplin.",
+        "long": "Bila Anda meyakini sesuatu, Anda mencurahkan seluruh hati untuk mewujudkannya."
+      },
+      {
+        "STT": "3",
+        "short": "Keberanian tampaknya muncul.",
+        "long": "Anda menginspirasi orang lain bukan dengan kesempurnaan, tetapi dengan menunjukkan keberanian untuk dilihat sebagaimana adanya Anda."
+      },
+      {
+        "STT": "4",
+        "short": "Rayakan orang lain untuk mengembangkan diri Anda.",
+        "long": "Anda memimpin dengan percaya diri, tetapi Anda memimpin dengan baik saat Anda mengangkat orang lain bersama Anda."
+      },
+      {
+        "STT": "5",
+        "short": "Keyakinan adalah kebaikan dalam tindakan.",
+        "long": "Anda membuat orang lain lebih berani hanya dengan memercayai mereka."
+      },
+      {
+        "STT": "6",
+        "short": "Emas bersinar karena kerja bagus.",
+        "long": "Anda membuktikan bahwa kepemimpinan adalah tentang melayani sama seperti tentang membimbing."
+      },
+      {
+        "STT": "7",
+        "short": "Pimpin dengan keras, dengarkan lebih keras.",
+        "long": "Anda mengingatkan orang bahwa ekspresi diri adalah hak, bukan hak istimewa."
+      },
+      {
+        "STT": "8",
+        "short": "Kesombongan berdengung ketika tujuan memimpin.",
+        "long": "Anda paham bahwa kekuatan sejati itu murah hati, bukan berisik."
+      },
+      {
+        "STT": "9",
+        "short": "Bagikan sorotan Anda dengan murah hati.",
+        "long": "Kemurahan hati Anda membuat Anda menarik; orang merasa dihargai hanya dengan berada di dekat Anda."
+      },
+      {
+        "STT": "10",
+        "short": "Bersinar untuk membantu orang lain melihat.",
+        "long": "Cahaya Anda tidak hanya bersinar — ia menghangatkan, menginspirasi, dan menarik orang lain keluar dari bayangan mereka sendiri."
+      },
+      {
+        "STT": "11",
+        "short": "Kehangatan menang lebih lama dari kekerasan.",
+        "long": "Semangat Anda membuat momen-momen biasa terasa seperti perayaan."
+      },
+      {
+        "STT": "12",
+        "short": "Raunganmu juga dapat menenangkan.",
+        "long": "Kebanggaan Anda paling kuat ketika datangnya mencapai sesuatu dengan integritas."
+      }
+    ]
+  },
+  {
+    "zodiac": "Virgo",
+    "items": [
+      {
+        "STT": "1",
+        "short": "Perawatan adalah kerajinan yang dapat Anda lihat.",
+        "long": "Anda menemukan kepuasan dalam mengubah kekacauan menjadi kejelasan."
+      },
+      {
+        "STT": "2",
+        "short": "Kejelasan adalah alat yang paling baik.",
+        "long": "Anda membantu orang lain melihat bahwa kemajuan dibangun atas perbaikan-perbaikan kecil yang konsisten."
+      },
+      {
+        "STT": "3",
+        "short": "Rincian menentukan hasilnya.",
+        "long": "Anda menetapkan standar yang tinggi pada diri sendiri karena Anda tahu Anda mampu memenuhinya."
+      },
+      {
+        "STT": "4",
+        "short": "Edit hari ini untuk memudahkan esok hari.",
+        "long": "Anda membuktikan bahwa ketepatan dan kasih sayang dapat hidup berdampingan."
+      },
+      {
+        "STT": "5",
+        "short": "Umpan balik yang jujur ​​menghargai potensi.",
+        "long": "Anda mengingatkan dunia bahwa persiapan adalah tindakan cinta."
+      },
+      {
+        "STT": "6",
+        "short": "Tingkatkan dengan lembut, pertahankan dengan hebat.",
+        "long": "Anda melihat apa yang terlewatkan oleh orang lain dan menggunakannya untuk membuat kehidupan lebih lancar bagi semua orang di sekitar Anda."
+      },
+      {
+        "STT": "7",
+        "short": "Ketertiban adalah kebaikan terhadap waktu.",
+        "long": "Anda memahami bahwa organisasi adalah kebebasan yang terselubung."
+      },
+      {
+        "STT": "8",
+        "short": "Kesempurnaan adalah latihan yang sabar.",
+        "long": "Perhatian Anda terhadap detail mengubah pekerjaan baik menjadi hasil luar biasa."
+      },
+      {
+        "STT": "9",
+        "short": "Ketepatan membuat kemajuan secara damai.",
+        "long": "Kepedulian Anda terlihat dari cara Anda memperbaiki, meningkatkan, dan menyempurnakan apa yang paling penting."
+      },
+      {
+        "STT": "10",
+        "short": "Mengurangi kebisingan, mengungkapkan makna.",
+        "long": "Kesabaran Anda terhadap proses menciptakan hasil yang layak ditunggu."
+      },
+      {
+        "STT": "11",
+        "short": "Perbaikan kecil membebaskan masa depan besar.",
+        "long": "Kepraktisan Anda adalah keseimbangan antara mimpi dan kenyataan."
+      },
+      {
+        "STT": "12",
+        "short": "Sistem menghemat energi masa depan.",
+        "long": "Keandalan Anda menjadikan Anda pilar yang tenang dalam kelompok atau proyek mana pun."
+      }
+    ]
+  },
+  {
+    "zodiac": "Libra",
+    "items": [
+      {
+        "STT": "1",
+        "short": "Kesepakatan menjaga keberanian tetap terhubung.",
+        "long": "Anda percaya bahwa keanggunan datang dari kebaikan, bukan hanya penampilan."
+      },
+      {
+        "STT": "2",
+        "short": "Keseimbangan itu aktif, bukan pasif.",
+        "long": "Anda membantu orang lain melihat berbagai sisi dari cerita yang sama."
+      },
+      {
+        "STT": "3",
+        "short": "Kecantikan dimulai dengan empati.",
+        "long": "Anda memberi inspirasi kepada orang lain untuk bekerja sama, bukan saling menentang."
+      },
+      {
+        "STT": "4",
+        "short": "Pilih keadilan, lalu pilih lagi.",
+        "long": "Anda tahu bahwa hubungan sejati datang dari mendengarkan dan berbicara."
+      },
+      {
+        "STT": "5",
+        "short": "Kompromi, bukan penghapusan diri.",
+        "long": "Anda membuktikan bahwa perdamaian dibangun, bukan ditemukan."
+      },
+      {
+        "STT": "6",
+        "short": "Diplomasi membentuk kebenaran yang pahit.",
+        "long": "Anda mengingatkan dunia bahwa keadilan bukanlah tentang kesamaan, tetapi tentang memahami apa yang benar-benar dibutuhkan setiap orang."
+      },
+      {
+        "STT": "7",
+        "short": "Pilihan yang elegan akan mendapatkan kepercayaan.",
+        "long": "Anda melihat keindahan dalam keseimbangan dan bekerja untuk menciptakannya di mana pun Anda pergi."
+      },
+      {
+        "STT": "8",
+        "short": "Kelembutan masih bisa tegas.",
+        "long": "Anda memahami bahwa kompromi bukanlah kelemahan tetapi kebijaksanaan."
+      },
+      {
+        "STT": "9",
+        "short": "Keanggunan tumbuh dari batasan yang baik.",
+        "long": "Diplomasi Anda dapat mengubah momen tegang menjadi peluang untuk berkembang."
+      },
+      {
+        "STT": "10",
+        "short": "Harmoni butuh sisi yang jujur.",
+        "long": "Karunia Anda adalah menemukan keharmonisan di mana orang lain hanya melihat konflik."
+      },
+      {
+        "STT": "11",
+        "short": "Dengarkan musik tengah.",
+        "long": "Kehadiran Anda dapat menenangkan ruangan bahkan sebelum Anda berbicara."
+      },
+      {
+        "STT": "12",
+        "short": "Kemenangan bersama bertahan lebih lama.",
+        "long": "Rasa keadilan Anda membuat Anda menjadi suara tepercaya dalam diskusi apa pun."
+      }
+    ]
+  },
+  {
+    "zodiac": "Kalajengking",
+    "items": [
+      {
+        "STT": "1",
+        "short": "Keberanian adalah kebenaran tanpa baju besi.",
+        "long": "Anda tidak takut menghadapi bagian-bagian kehidupan yang gelap untuk dapat bertumbuh."
+      },
+      {
+        "STT": "2",
+        "short": "Kedalaman membuat pengabdian abadi.",
+        "long": "Anda dapat melihat potensi bahkan dalam apa yang orang lain anggap rusak."
+      },
+      {
+        "STT": "3",
+        "short": "Hati yang terjaga masih dapat bersinar.",
+        "long": "Anda menginspirasi orang lain untuk hidup dengan gairah dan tujuan."
+      },
+      {
+        "STT": "4",
+        "short": "Intensitas membutuhkan wadah yang aman.",
+        "long": "Anda melindungi orang-orang yang Anda sayangi dengan pengabdian yang kuat."
+      },
+      {
+        "STT": "5",
+        "short": "Intuisi mengingat apa yang dilupakan pikiran.",
+        "long": "Anda membuktikan bahwa kekuatan dan kepekaan dapat hidup berdampingan."
+      },
+      {
+        "STT": "6",
+        "short": "Loyalitas adalah kejujuran tanpa rasa takut.",
+        "long": "Anda memahami bahwa akhir hanyalah transformasi yang tersamar."
+      },
+      {
+        "STT": "7",
+        "short": "Obsesi menjadi lebih baik jika dipandu.",
+        "long": "Anda memahami bahwa kerentanan adalah akar keintiman sejati."
+      },
+      {
+        "STT": "8",
+        "short": "Kekuatan yang tenang dapat menggerakkan gunung.",
+        "long": "Anda menghargai kesetiaan di atas segalanya dan memberikannya tanpa ragu setelah kepercayaan diperoleh."
+      },
+      {
+        "STT": "9",
+        "short": "Rahasia menyusut di bawah sinar matahari.",
+        "long": "Kedalamanmu adalah kekuatanmu — kamu melihat apa yang ada di bawah permukaan ketika orang lain hanya melihatnya sekilas."
+      },
+      {
+        "STT": "10",
+        "short": "Melepaskan kulit untuk tetap hidup.",
+        "long": "Tekadmu membuatmu tak terhentikan saat hatimu berkomitmen."
+      },
+      {
+        "STT": "11",
+        "short": "Bertransformasi atau ditarik oleh waktu.",
+        "long": "Intensitas Anda dapat mengubah situasi dan menginspirasi perubahan di tempat yang paling membutuhkannya."
+      },
+      {
+        "STT": "12",
+        "short": "Kepercayaan dibangun secara perlahan dan sakral.",
+        "long": "Kehadiran Anda menuntut kejujuran, dari diri Anda sendiri dan orang lain."
+      }
+    ]
+  },
+  {
+    "zodiac": "Sagittarius",
+    "items": [
+      {
+        "STT": "1",
+        "short": "Petualangan adalah optimisme yang disiplin.",
+        "long": "Anda percaya bahwa kebebasan lebih banyak berkaitan dengan tanggung jawab daripada pilihan."
+      },
+      {
+        "STT": "2",
+        "short": "Ajukan pertanyaan yang lebih berani.",
+        "long": "Anda menginspirasi orang lain untuk menjelajah di luar zona nyaman mereka."
+      },
+      {
+        "STT": "3",
+        "short": "Gambaran besar membutuhkan rencana kecil.",
+        "long": "Anda hidup dengan keterbukaan yang mengundang peluang."
+      },
+      {
+        "STT": "4",
+        "short": "Keterusterangan dapat menjangkau paling jauh.",
+        "long": "Anda membuktikan bahwa harapan adalah bentuk keberanian."
+      },
+      {
+        "STT": "5",
+        "short": "Arah muncul setelah keberangkatan.",
+        "long": "Anda mengingatkan orang-orang bahwa petualangan bukan sekadar perjalanan — melainkan pola pikir."
+      },
+      {
+        "STT": "6",
+        "short": "Kebebasan menghormati tanggung jawab.",
+        "long": "Anda melihat setiap akhir sebagai awal baru yang layak dikejar."
+      },
+      {
+        "STT": "7",
+        "short": "Harapan berhasil sesuai jadwal.",
+        "long": "Anda mengajarkan orang lain bahwa pertumbuhan datang dari merangkul hal yang tidak diketahui."
+      },
+      {
+        "STT": "8",
+        "short": "Cakrawala melebar dengan kerendahan hati.",
+        "long": "Jiwa petualang Anda membuat kehidupan lebih kaya bagi semua orang di sekitar Anda."
+      },
+      {
+        "STT": "9",
+        "short": "Sukacita adalah target yang bergerak.",
+        "long": "Keingintahuan Anda memicu kebijaksanaan Anda dan membuat kehidupan selalu menarik."
+      },
+      {
+        "STT": "10",
+        "short": "Tertawalah pelan, belajarlah secara mendalam.",
+        "long": "Kejujuran Anda, meskipun berani, berakar pada kepedulian."
+      },
+      {
+        "STT": "11",
+        "short": "Ambillah risiko dengan bijaksana, jangan gegabah.",
+        "long": "Tawa Anda adalah pengingat bahwa kegembiraan adalah bagian penting dari perjalanan."
+      },
+      {
+        "STT": "12",
+        "short": "Berkeliaran untuk mempertajam keajaiban.",
+        "long": "Optimisme Anda membuka pintu-pintu yang sebelumnya tertutup karena keraguan."
+      }
+    ]
+  },
+  {
+    "zodiac": "Capricornus",
+    "items": [
+      {
+        "STT": "1",
+        "short": "Ambisi menghargai usaha yang konsisten.",
+        "long": "Anda adalah bukti bahwa kerja keras mempunyai keajaiban tersendiri."
+      },
+      {
+        "STT": "2",
+        "short": "Batasan membuat kemajuan dapat diprediksi.",
+        "long": "Anda menciptakan keamanan bukan hanya untuk diri Anda sendiri, tetapi juga untuk orang-orang yang mengandalkan Anda."
+      },
+      {
+        "STT": "3",
+        "short": "Bangunlah tangga, bukan tiang.",
+        "long": "Anda menemukan kekuatan dalam struktur dan kejelasan dalam perencanaan."
+      },
+      {
+        "STT": "4",
+        "short": "Naiklah perlahan untuk berdiri kokoh.",
+        "long": "Anda menginspirasi orang lain dengan kemampuan Anda untuk tetap fokus di bawah tekanan."
+      },
+      {
+        "STT": "5",
+        "short": "Disiplin melindungi impian Anda.",
+        "long": "Anda tahu bahwa tujuan jangka panjang dibangun berdasarkan kebiasaan sehari-hari."
+      },
+      {
+        "STT": "6",
+        "short": "Dapatkan kepercayaan, lalu pertahankan.",
+        "long": "Anda mengingatkan dunia bahwa konsistensi mengalahkan intensitas dalam jangka panjang."
+      },
+      {
+        "STT": "7",
+        "short": "Ketahanan mengalahkan antusiasme.",
+        "long": "Anda mengambil tanggung jawab bukan karena itu mudah, tetapi karena itu benar."
+      },
+      {
+        "STT": "8",
+        "short": "Fokus menyelesaikan apa yang dimulai oleh bakat.",
+        "long": "Anda memahami bahwa kesuksesan sejati adalah kesuksesan yang berkelanjutan, bukan kesuksesan yang terburu-buru."
+      },
+      {
+        "STT": "9",
+        "short": "Warisan tumbuh selangkah demi selangkah setiap harinya.",
+        "long": "Ambisi Anda stabil dan terarah."
+      },
+      {
+        "STT": "10",
+        "short": "Rencana adalah janji pada diri sendiri.",
+        "long": "Disiplin Anda membangun mimpi menjadi kenyataan selangkah demi selangkah."
+      },
+      {
+        "STT": "11",
+        "short": "Keandalan adalah kecerdasan yang langka.",
+        "long": "Kesabaran Anda dalam proses menciptakan hasil yang bertahan lama."
+      },
+      {
+        "STT": "12",
+        "short": "Struktur membebaskan keberanian.",
+        "long": "Ketahanan Anda datang dari mengetahui nilai kegigihan."
+      }
+    ]
+  },
+  {
+    "zodiac": "Aquarius",
+    "items": [
+      {
+        "STT": "1",
+        "short": "Koneksi adalah teknologi sesungguhnya.",
+        "long": "Anda tidak takut untuk tampil beda jika itu berarti menjadi autentik."
+      },
+      {
+        "STT": "2",
+        "short": "Berbeda masih bisa diandalkan.",
+        "long": "Anda meyakini inovasi hanya bernilai jika memberi manfaat bagi kolektif."
+      },
+      {
+        "STT": "3",
+        "short": "Empati meningkatkan inovasi.",
+        "long": "Anda memperjuangkan ide-ide yang menantang status quo."
+      },
+      {
+        "STT": "4",
+        "short": "Ide adalah prototipe untuk perubahan.",
+        "long": "Anda menciptakan hubungan antara orang dan ide yang tampak sangat berbeda."
+      },
+      {
+        "STT": "5",
+        "short": "Berpendapatlah dengan lembut, sertakan dengan murah hati.",
+        "long": "Anda tahu bahwa kemajuan sejati membutuhkan waktu dan kolaborasi."
+      },
+      {
+        "STT": "6",
+        "short": "Pemberontak yang baik hati mendesain ulang masa depan.",
+        "long": "Anda membuktikan bahwa kecerdasan dan empati merupakan pasangan yang kuat."
+      },
+      {
+        "STT": "7",
+        "short": "Orisinalitas melayani kolektif.",
+        "long": "Anda memicu perubahan dengan menunjukkan bahwa satu orang dapat memengaruhi banyak orang."
+      },
+      {
+        "STT": "8",
+        "short": "Kemajuan membutuhkan pilot yang sabar.",
+        "long": "Kasih sayang Anda membuat kreativitas Anda bermakna."
+      },
+      {
+        "STT": "9",
+        "short": "Pertanyakan aturan, pertahankan prinsip.",
+        "long": "Kemandirian Anda menunjukkan kepada orang lain nilai kepercayaan diri."
+      },
+      {
+        "STT": "10",
+        "short": "Bagikan kredit, gandakan dampak.",
+        "long": "Wawasan Anda sering kali datang sebelum waktunya."
+      },
+      {
+        "STT": "11",
+        "short": "Berpikir luas, bertindak bijaksana.",
+        "long": "Orisinalitas Anda menginspirasi orang lain untuk berpikir berbeda."
+      },
+      {
+        "STT": "12",
+        "short": "Visi adalah tanggung jawab kedepannya.",
+        "long": "Visi Anda melihat berbagai kemungkinan sementara orang lain melihat keterbatasan."
+      }
+    ]
+  },
+  {
+    "zodiac": "Pisces",
+    "items": [
+      {
+        "STT": "1",
+        "short": "Seni memecahkan masalah yang tersembunyi.",
+        "long": "Anda menemukan makna bahkan pada momen terkecil."
+      },
+      {
+        "STT": "2",
+        "short": "Percaya dengan lembut, bangun dengan mantap.",
+        "long": "Anda sembuh melalui pemahaman, bukan hanya nasihat."
+      },
+      {
+        "STT": "3",
+        "short": "Mimpi merancang desain masa depan.",
+        "long": "Anda menginspirasi orang lain untuk percaya pada kemungkinan di luar apa yang dapat mereka lihat."
+      },
+      {
+        "STT": "4",
+        "short": "Mengalir saja, jangan memaksakan.",
+        "long": "Anda membuktikan bahwa imajinasi adalah kekuatan untuk perubahan nyata."
+      },
+      {
+        "STT": "5",
+        "short": "Pengampunan membebaskan masa depan Anda.",
+        "long": "Anda mengingatkan orang bahwa kelembutan adalah kekuatan."
+      },
+      {
+        "STT": "6",
+        "short": "Imajinasi adalah kasih sayang yang praktis.",
+        "long": "Anda melihat keindahan di tempat-tempat yang kebanyakan orang mengabaikannya."
+      },
+      {
+        "STT": "7",
+        "short": "Kebaikan hidup lebih lama dari kepintaran.",
+        "long": "Anda mengajarkan bahwa kasih sayang adalah suatu tindakan, bukan sekadar perasaan."
+      },
+      {
+        "STT": "8",
+        "short": "Misteri memotivasi pekerjaan yang bermakna.",
+        "long": "Kemampuan beradaptasi Anda mengalir seperti air, menyesuaikan dengan apa pun yang dibutuhkan kehidupan."
+      },
+      {
+        "STT": "9",
+        "short": "Istirahatlah yang menunjukkan rutenya.",
+        "long": "Kreativitas Anda mengubah emosi menjadi seni dan ide menjadi keajaiban."
+      },
+      {
+        "STT": "10",
+        "short": "Sensitivitas merasakan jalan pintas.",
+        "long": "Mimpi Anda adalah cetak biru untuk masa depan yang ingin Anda ciptakan."
+      },
+      {
+        "STT": "11",
+        "short": "Fokus lembut mempertajam intuisi.",
+        "long": "Empati Anda memungkinkan Anda merasakan dunia dengan cara yang tidak bisa dilakukan orang lain."
+      },
+      {
+        "STT": "12",
+        "short": "Kelembutan adalah kekuatan strategis.",
+        "long": "Intuisi Anda membimbing Anda bahkan saat logika tidak ada."
+      }
+    ]
+  }
+]

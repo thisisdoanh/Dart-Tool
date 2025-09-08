@@ -1,0 +1,782 @@
+[
+  {
+    "zodiac": "Bạch Dương",
+    "items": [
+      {
+        "STT": "1",
+        "short": "Dẫn dắt bằng lòng can đảm, tinh chỉnh bằng sự kiên nhẫn.",
+        "long": "Sự tự tin không phát triển từ việc tránh thất bại, mà từ việc tiến về phía trước với suy nghĩ rằng bạn có thể đứng dậy sau mỗi lần vấp ngã."
+      },
+      {
+        "STT": "2",
+        "short": "Những tia lửa nhỏ bắt đầu cho những hành trình táo bạo.",
+        "long": "Ngay cả tia lửa nhỏ nhất trong quyết tâm của bạn cũng có thể thổi bùng ngọn lửa thay đổi trong chính bạn và người khác."
+      },
+      {
+        "STT": "3",
+        "short": "Hành động trước, sau đó định hình con đường.",
+        "long": "Mỗi thử thách là một lời mời gọi lòng can đảm của bạn để trở nên mạnh mẽ hơn và sự tự tin của bạn sẽ bùng cháy hơn."
+      },
+      {
+        "STT": "4",
+        "short": "Những trái tim dũng cảm học bằng cách thực hành.",
+        "long": "Lãnh đạo không chỉ bằng sức mạnh mà còn bằng tầm nhìn để nhìn thấy cơ hội ở nơi mà người khác chỉ thấy ngõ cụt."
+      },
+      {
+        "STT": "5",
+        "short": "Năng lượng tăng lên ở nơi có sự tập trung.",
+        "long": "Cuộc sống sẽ tưởng thưởng cho những ai hành động – hãy là lý do khiến ngày mai có điều gì đó đáng kinh ngạc mà hôm nay không có."
+      },
+      {
+        "STT": "6",
+        "short": "Bắt đầu trước khi bạn cảm thấy sẵn sàng.",
+        "long": "Những trở ngại chỉ đơn giản là những lối đi vòng để cho thấy bạn có thể tháo vát và kiên trì đến mức nào."
+      },
+      {
+        "STT": "7",
+        "short": "Hãy biến nỗi sợ thành người thầy yêu thích của bạn.",
+        "long": "Niềm đam mê sẽ tiếp thêm sức mạnh cho bạn, nhưng sự tập trung sẽ đưa bạn tiến xa hơn — hãy kết hợp cả hai và chứng kiến ​​điều không thể trở thành thói quen."
+      },
+      {
+        "STT": "8",
+        "short": "Sự trực tiếp có thể mở ra những cánh cửa ẩn giấu.",
+        "long": "Thế giới sẽ theo đuổi những ai dám bước đi đầu tiên mà không cần biết trước mọi câu trả lời."
+      },
+      {
+        "STT": "9",
+        "short": "Lòng can đảm nảy nở từ những nỗ lực nhỏ bé.",
+        "long": "Khi nỗi sợ hãi thì thầm về giới hạn, hãy trả lời bằng hành động chứng minh rằng bạn là vô hạn."
+      },
+      {
+        "STT": "10",
+        "short": "Biến sự thôi thúc thành ý định.",
+        "long": "Bạn sinh ra để truyền cảm hứng hành động, để chứng minh rằng lòng dũng cảm có sức lan tỏa và động lực là một sự lựa chọn."
+      },
+      {
+        "STT": "11",
+        "short": "Di chuyển nhanh, sửa chữa tử tế.",
+        "long": "Tinh thần táo bạo của bạn không bao giờ có nghĩa là phải xếp hàng chờ đợi — hãy tiến lên, tạo ra con đường riêng của mình và dẫn đầu với ý định không sợ hãi."
+      },
+      {
+        "STT": "12",
+        "short": "Lửa cần có mục đích để tỏa sáng.",
+        "long": "Năng lượng của bạn là một món quà - hãy sử dụng nó để khai phá những điều chưa ai dám làm."
+      }
+    ]
+  },
+  {
+    "zodiac": "Kim Ngưu",
+    "items": [
+      {
+        "STT": "1",
+        "short": "Tạo sự thoải mái để nuôi dưỡng lòng can đảm.",
+        "long": "Ngay cả trong một thế giới ồn ào, sự kiên định thầm lặng của bạn vẫn có sức thuyết phục hơn bất kỳ lời hứa suông nào."
+      },
+      {
+        "STT": "2",
+        "short": "Chọn chất lượng, tôn trọng giới hạn.",
+        "long": "Mỗi lựa chọn bạn đưa ra đều xây dựng nền tảng cho điều gì đó lớn lao hơn chính bạn, và đó chính là di sản của bạn."
+      },
+      {
+        "STT": "3",
+        "short": "Hãy cam kết và để rễ cây nuôi dưỡng bạn.",
+        "long": "Sự ổn định là siêu năng lực của bạn — hãy tin rằng những bước đi chậm rãi, thận trọng sẽ đưa bạn tiến xa hơn bất kỳ cú chạy nước rút liều lĩnh nào."
+      },
+      {
+        "STT": "4",
+        "short": "Trái tim vững vàng mang theo những giấc mơ nặng nề.",
+        "long": "Với bạn, thành công không phải là tốc độ mà là tạo ra thứ gì đó đáng để giữ lại trong nhiều năm tới."
+      },
+      {
+        "STT": "5",
+        "short": "Sự kiên nhẫn làm cho vẻ đẹp trở nên thiết thực.",
+        "long": "Bạn xây dựng cuộc sống, ước mơ và tương lai từng bước một, với sự kiên nhẫn để chúng tồn tại suốt đời."
+      },
+      {
+        "STT": "6",
+        "short": "Bảo vệ hòa bình, sau đó theo đuổi tiến bộ.",
+        "long": "Bạn biết rằng vẻ đẹp sẽ đẹp nhất khi đi kèm với độ bền — những gì bạn tạo ra sẽ trường tồn theo thời gian."
+      },
+      {
+        "STT": "7",
+        "short": "Nỗ lực thầm lặng sẽ tạo nên sức mạnh.",
+        "long": "Bạn nhắc nhở mọi người rằng sự xa xỉ thực sự là sự bình yên trong tâm hồn và sự thoải mái khi biết mình là ai."
+      },
+      {
+        "STT": "8",
+        "short": "Những thay đổi chậm sẽ tồn tại lâu nhất.",
+        "long": "Bạn dạy cho thế giới rằng sự kiên nhẫn không phải là chờ đợi - mà là hành động âm thầm cho đến khi đạt được kết quả không thể phủ nhận."
+      },
+      {
+        "STT": "9",
+        "short": "Sự bền bỉ mềm mại sẽ định hình lại đá.",
+        "long": "Sự hiện diện bình tĩnh của bạn có sức mạnh neo giữ những cơn bão, cả trong chính bạn và những người xung quanh bạn."
+      },
+      {
+        "STT": "10",
+        "short": "Sự ổn định là một lựa chọn dũng cảm.",
+        "long": "Sự quyết tâm của bạn sẽ biến mọi điều \"có thể\" thành \"chắc chắn\" khi có đủ thời gian để nuôi dưỡng nó."
+      },
+      {
+        "STT": "11",
+        "short": "Những bước đi vững chắc sẽ bền bỉ hơn những cú chạy nước rút đột ngột.",
+        "long": "Lòng trung thành của bạn khiến mọi người cảm thấy đủ an toàn để bén rễ và nở hoa ở nơi họ được trồng."
+      },
+      {
+        "STT": "12",
+        "short": "Giá trị tăng lên nhờ sự chăm sóc liên tục.",
+        "long": "Sự ổn định của bạn là một món quà trong một thế giới thay đổi quá nhanh khiến hầu hết mọi người không kịp thở."
+      }
+    ]
+  },
+  {
+    "zodiac": "Song Tử",
+    "items": [
+      {
+        "STT": "1",
+        "short": "Thay đổi góc nhìn, không phải mục tiêu.",
+        "long": "Trò chuyện là nghề của bạn — với mỗi từ ngữ, bạn mở ra cánh cửa cho sự hiểu biết và kết nối."
+      },
+      {
+        "STT": "2",
+        "short": "Đối thoại là suy nghĩ chuyển động.",
+        "long": "Mỗi cuộc trò chuyện với em đều là một cuộc phiêu lưu, và đó là món quà quý giá và hiếm có."
+      },
+      {
+        "STT": "3",
+        "short": "Sự tò mò kết nối những sự việc bất ngờ.",
+        "long": "Sự đa dạng sẽ tiếp thêm năng lượng cho bạn — mỗi trải nghiệm mới là một trang mới trong câu chuyện mà bạn đang viết về chính mình."
+      },
+      {
+        "STT": "4",
+        "short": "Sự linh hoạt là sự tự do tập trung.",
+        "long": "Bạn là bằng chứng cho thấy khả năng thích nghi là một dạng tài năng, có thể phát triển mạnh mẽ trong bất kỳ môi trường nào bạn bước vào."
+      },
+      {
+        "STT": "5",
+        "short": "Ý tưởng cần không khí, không phải lồng giam.",
+        "long": "Bạn kết nối những người mà nếu không có bạn họ sẽ không bao giờ gặp nhau, tạo nên những cộng đồng từ những ý tưởng chung."
+      },
+      {
+        "STT": "6",
+        "short": "Học hai lần bằng cách dạy một lần.",
+        "long": "Bạn nhắc nhở thế giới rằng kiến ​​thức là để chia sẻ chứ không phải để lưu trữ."
+      },
+      {
+        "STT": "7",
+        "short": "Những suy nghĩ nhẹ nhàng sẽ xua tan những ngày nặng nề.",
+        "long": "Bạn dạy mọi người rằng cách tốt nhất để học là liên tục đặt câu hỏi, ngay cả khi câu trả lời thay đổi theo thời gian."
+      },
+      {
+        "STT": "8",
+        "short": "Câu hỏi là cầu nối dẫn đến sự hiểu biết sâu sắc.",
+        "long": "Bạn biến sự thay đổi thành cơ hội nhanh hơn hầu hết mọi người có thể nêu tên vấn đề."
+      },
+      {
+        "STT": "9",
+        "short": "Nói chuyện tử tế, chỉnh sửa dũng cảm.",
+        "long": "Sự quyến rũ của bạn không chỉ nằm ở những gì bạn nói mà còn ở cách bạn lắng nghe với sự tò mò thực sự."
+      },
+      {
+        "STT": "10",
+        "short": "Chuyển làn đường để nhìn rõ hơn.",
+        "long": "Sự sáng tạo của bạn không chỉ là suy nghĩ vượt ra ngoài khuôn khổ mà còn đặt câu hỏi tại sao khuôn khổ lại tồn tại."
+      },
+      {
+        "STT": "11",
+        "short": "Sự đa dạng giúp trí tuệ luôn sáng suốt.",
+        "long": "Bản chất kép của bạn không phải là một khuyết điểm mà là một loạt các khả năng mà người khác chỉ có thể mơ ước."
+      },
+      {
+        "STT": "12",
+        "short": "Từ ngữ có thể trôi đi nhưng vẫn đến được đích.",
+        "long": "Tâm trí bạn chuyển động nhanh như chớp, lóe lên những ý tưởng khơi dậy sự tò mò ở tất cả mọi người bạn gặp."
+      }
+    ]
+  },
+  {
+    "zodiac": "Bệnh ung thư",
+    "items": [
+      {
+        "STT": "1",
+        "short": "Ranh giới cho phép tình yêu được thở.",
+        "long": "Sự thoải mái bạn mang lại cũng quan trọng như lời khuyên bạn chia sẻ."
+      },
+      {
+        "STT": "2",
+        "short": "Quan tâm sâu sắc, mang vác nhẹ nhàng.",
+        "long": "Bạn cảm thấy sâu sắc và sự đồng cảm là một siêu năng lực trong một thế giới thường vội vã bỏ qua cảm xúc."
+      },
+      {
+        "STT": "3",
+        "short": "Cảm xúc là sự hướng dẫn trôi chảy.",
+        "long": "Bạn biết rằng lòng tin được xây dựng chậm rãi nhưng có thể tồn tại mãi mãi khi được tôn trọng."
+      },
+      {
+        "STT": "4",
+        "short": "Sự dịu dàng có thể chữa lành những nơi không nhìn thấy được.",
+        "long": "Bạn bảo vệ mà không bóp nghẹt, yêu thương vô điều kiện và hướng dẫn mà không đòi hỏi."
+      },
+      {
+        "STT": "5",
+        "short": "Giữ chặt, giữ lỏng.",
+        "long": "Bạn chứng minh rằng tình yêu ở dạng lặng lẽ nhất thường là mạnh mẽ nhất."
+      },
+      {
+        "STT": "6",
+        "short": "Nhà là nơi bạn có thể chữa lành.",
+        "long": "Bạn nhắc nhở thế giới rằng sự dễ bị tổn thương là một cây cầu chứ không phải là điểm yếu."
+      },
+      {
+        "STT": "7",
+        "short": "Nuôi dưỡng những gì bạn muốn giữ lại.",
+        "long": "Bạn hiểu rằng quan tâm đến người khác trước tiên phải bắt đầu từ việc quan tâm đến chính mình."
+      },
+      {
+        "STT": "8",
+        "short": "Bảo vệ hòa bình như một lời hứa.",
+        "long": "Sự quan tâm của bạn là sức mạnh thầm lặng che chở cho người khác ngay cả khi họ không nhận ra rằng họ cần điều đó."
+      },
+      {
+        "STT": "9",
+        "short": "Nghỉ ngơi là lòng can đảm có trách nhiệm.",
+        "long": "Ngôi nhà của bạn — dù là về mặt vật chất hay tinh thần — là nơi trú ẩn cho những ai may mắn được vào nhà."
+      },
+      {
+        "STT": "10",
+        "short": "Rễ cây nhớ hướng của bạn.",
+        "long": "Trực giác của bạn có thể đọc được tình huống từ rất lâu trước khi người khác nhìn thấy toàn cảnh."
+      },
+      {
+        "STT": "11",
+        "short": "Sự nhạy cảm là sự rõ ràng mang tính chiến lược.",
+        "long": "Lòng trung thành của bạn giúp duy trì các mối quan hệ bền vững ngay cả trong những cơn bão dữ dội nhất."
+      },
+      {
+        "STT": "12",
+        "short": "Sự mềm mại là nơi trú ẩn vững chắc.",
+        "long": "Sự hiện diện của bạn biến những không gian xa lạ thành nơi đáng thuộc về."
+      }
+    ]
+  },
+  {
+    "zodiac": "Sư Tử",
+    "items": [
+      {
+        "STT": "1",
+        "short": "Sự táo bạo cần phải có trách nhiệm.",
+        "long": "Sự công nhận không có ý nghĩa gì so với niềm vui khi biết rằng bạn đã làm cho ngày của người khác tươi sáng hơn."
+      },
+      {
+        "STT": "2",
+        "short": "Sự táo bạo là ánh sáng có kỷ luật.",
+        "long": "Khi bạn tin vào điều gì đó, bạn sẽ dồn hết tâm huyết để biến điều đó thành hiện thực."
+      },
+      {
+        "STT": "3",
+        "short": "Lòng dũng cảm có vẻ như đang xuất hiện.",
+        "long": "Bạn truyền cảm hứng cho người khác không phải bằng sự hoàn hảo, mà bằng cách thể hiện lòng can đảm để được nhìn nhận đúng con người bạn."
+      },
+      {
+        "STT": "4",
+        "short": "Tôn vinh người khác để phát triển bản thân.",
+        "long": "Bạn lãnh đạo bằng sự tự tin, nhưng bạn lãnh đạo tốt nhất khi bạn nâng đỡ người khác cùng với mình."
+      },
+      {
+        "STT": "5",
+        "short": "Sự tự tin chính là lòng tốt được thể hiện bằng hành động.",
+        "long": "Bạn khiến người khác trở nên dũng cảm hơn chỉ bằng cách tin tưởng vào họ."
+      },
+      {
+        "STT": "6",
+        "short": "Vàng tỏa sáng từ công việc tốt.",
+        "long": "Bạn chứng minh rằng lãnh đạo là phục vụ nhiều như là hướng dẫn."
+      },
+      {
+        "STT": "7",
+        "short": "Hãy dẫn dắt lớn tiếng, lắng nghe lớn tiếng.",
+        "long": "Bạn nhắc mọi người rằng việc thể hiện bản thân là một quyền chứ không phải là một đặc ân."
+      },
+      {
+        "STT": "8",
+        "short": "Niềm kiêu hãnh trỗi dậy khi có mục đích dẫn đường.",
+        "long": "Bạn hiểu rằng sức mạnh thực sự là sự ân cần, không phải là sự ồn ào."
+      },
+      {
+        "STT": "9",
+        "short": "Hãy hào phóng chia sẻ sự chú ý của bạn.",
+        "long": "Sự hào phóng của bạn khiến bạn trở nên thu hút; mọi người cảm thấy được trân trọng chỉ khi ở bên bạn."
+      },
+      {
+        "STT": "10",
+        "short": "Tỏa sáng để giúp người khác nhìn thấy.",
+        "long": "Ánh sáng của bạn không chỉ tỏa sáng mà còn sưởi ấm, truyền cảm hứng và giúp người khác thoát khỏi bóng tối của chính họ."
+      },
+      {
+        "STT": "11",
+        "short": "Sự ấm áp luôn thắng thế vũ lực.",
+        "long": "Niềm đam mê của bạn khiến những khoảnh khắc bình thường trở nên đáng nhớ."
+      },
+      {
+        "STT": "12",
+        "short": "Tiếng gầm của bạn cũng có thể trấn an.",
+        "long": "Niềm tự hào của bạn sẽ lớn nhất khi đạt được điều gì đó bằng sự chính trực."
+      }
+    ]
+  },
+  {
+    "zodiac": "Xử Nữ",
+    "items": [
+      {
+        "STT": "1",
+        "short": "Bạn có thể thấy sự cẩn thận là một nghề thủ công.",
+        "long": "Bạn tìm thấy sự thỏa mãn khi biến sự hỗn loạn thành sự rõ ràng."
+      },
+      {
+        "STT": "2",
+        "short": "Sự rõ ràng là công cụ tốt nhất.",
+        "long": "Bạn giúp người khác thấy rằng sự tiến bộ được xây dựng dựa trên những cải thiện nhỏ và nhất quán."
+      },
+      {
+        "STT": "3",
+        "short": "Chi tiết quyết định kết quả.",
+        "long": "Bạn đặt ra những tiêu chuẩn cao cho bản thân vì bạn biết mình có khả năng đạt được chúng."
+      },
+      {
+        "STT": "4",
+        "short": "Chỉnh sửa hôm nay để ngày mai dễ dàng hơn.",
+        "long": "Bạn chứng minh rằng sự chính xác và lòng trắc ẩn có thể tồn tại song song."
+      },
+      {
+        "STT": "5",
+        "short": "Phản hồi trung thực tôn vinh tiềm năng.",
+        "long": "Bạn nhắc nhở thế giới rằng sự chuẩn bị là một hành động của tình yêu."
+      },
+      {
+        "STT": "6",
+        "short": "Cải thiện nhẹ nhàng, duy trì mạnh mẽ.",
+        "long": "Bạn nhìn thấy những gì người khác bỏ lỡ và sử dụng điều đó để cuộc sống của mọi người xung quanh bạn trở nên dễ dàng hơn."
+      },
+      {
+        "STT": "7",
+        "short": "Trật tự là sự tử tế với thời gian.",
+        "long": "Bạn hiểu rằng tổ chức chính là sự tự do trá hình."
+      },
+      {
+        "STT": "8",
+        "short": "Hoàn hảo là sự luyện tập kiên nhẫn.",
+        "long": "Sự chú ý của bạn đến từng chi tiết sẽ biến công việc tốt thành kết quả phi thường."
+      },
+      {
+        "STT": "9",
+        "short": "Sự chính xác mang lại tiến triển hòa bình.",
+        "long": "Sự quan tâm của bạn thể hiện ở cách bạn tinh chỉnh, cải thiện và hoàn thiện những gì quan trọng nhất."
+      },
+      {
+        "STT": "10",
+        "short": "Giảm tiếng ồn, tiết lộ ý nghĩa.",
+        "long": "Sự kiên nhẫn của bạn trong quá trình này sẽ tạo ra kết quả đáng để chờ đợi."
+      },
+      {
+        "STT": "11",
+        "short": "Sửa chữa nhỏ tạo ra tương lai lớn.",
+        "long": "Tính thực tế của bạn là sự cân bằng giữa ước mơ và hiện thực."
+      },
+      {
+        "STT": "12",
+        "short": "Hệ thống tiết kiệm năng lượng trong tương lai.",
+        "long": "Sự đáng tin cậy của bạn khiến bạn trở thành trụ cột thầm lặng trong bất kỳ nhóm hoặc dự án nào."
+      }
+    ]
+  },
+  {
+    "zodiac": "Thiên Bình",
+    "items": [
+      {
+        "STT": "1",
+        "short": "Các thỏa thuận giúp duy trì lòng can đảm.",
+        "long": "Bạn tin rằng sự thanh lịch đến từ lòng tốt chứ không chỉ là vẻ bề ngoài."
+      },
+      {
+        "STT": "2",
+        "short": "Sự cân bằng là chủ động, không phải thụ động.",
+        "long": "Bạn giúp người khác nhìn thấy nhiều khía cạnh của cùng một câu chuyện."
+      },
+      {
+        "STT": "3",
+        "short": "Vẻ đẹp bắt đầu từ sự đồng cảm.",
+        "long": "Bạn truyền cảm hứng cho mọi người cùng làm việc, chứ không phải chống đối nhau."
+      },
+      {
+        "STT": "4",
+        "short": "Chọn sự công bằng, rồi chọn lại.",
+        "long": "Bạn biết rằng sự kết nối thực sự đến từ việc lắng nghe nhiều hơn là nói."
+      },
+      {
+        "STT": "5",
+        "short": "Thỏa hiệp chứ không phải tự xóa bỏ.",
+        "long": "Bạn chứng minh rằng hòa bình được xây dựng chứ không phải được tìm thấy."
+      },
+      {
+        "STT": "6",
+        "short": "Ngoại giao hình thành nên sự thật khó khăn.",
+        "long": "Bạn nhắc nhở thế giới rằng công bằng không phải là sự giống nhau mà là sự hiểu biết về nhu cầu thực sự của mỗi người."
+      },
+      {
+        "STT": "7",
+        "short": "Lựa chọn thanh lịch tạo nên sự tin tưởng.",
+        "long": "Bạn nhìn thấy vẻ đẹp trong sự cân bằng và nỗ lực tạo ra nó ở bất cứ nơi đâu bạn đến."
+      },
+      {
+        "STT": "8",
+        "short": "Sự dịu dàng vẫn có thể cứng rắn.",
+        "long": "Bạn hiểu rằng thỏa hiệp không phải là yếu đuối mà là khôn ngoan."
+      },
+      {
+        "STT": "9",
+        "short": "Ân điển phát triển từ những ranh giới tốt.",
+        "long": "Tài ngoại giao của bạn có thể biến những khoảnh khắc căng thẳng thành cơ hội để phát triển."
+      },
+      {
+        "STT": "10",
+        "short": "Sự hòa hợp cần có những ranh giới trung thực.",
+        "long": "Món quà của bạn là tìm thấy sự hòa hợp ở nơi mà người khác chỉ thấy xung đột."
+      },
+      {
+        "STT": "11",
+        "short": "Hãy lắng nghe phần nhạc ở giữa.",
+        "long": "Sự hiện diện của bạn có thể làm căn phòng trở nên yên tĩnh trước khi bạn kịp lên tiếng."
+      },
+      {
+        "STT": "12",
+        "short": "Chiến thắng chung sẽ kéo dài lâu hơn.",
+        "long": "Cảm giác công bằng của bạn khiến bạn trở thành tiếng nói đáng tin cậy trong mọi cuộc thảo luận."
+      }
+    ]
+  },
+  {
+    "zodiac": "Bọ cạp",
+    "items": [
+      {
+        "STT": "1",
+        "short": "Lòng can đảm là sự thật không có áo giáp.",
+        "long": "Bạn không sợ phải đối mặt với những khía cạnh đen tối của cuộc sống để trưởng thành."
+      },
+      {
+        "STT": "2",
+        "short": "Độ sâu làm cho sự tận tâm bền vững.",
+        "long": "Bạn có thể nhìn thấy tiềm năng ngay cả trong những thứ mà người khác cho là hỏng."
+      },
+      {
+        "STT": "3",
+        "short": "Những trái tim được bảo vệ vẫn có thể tỏa sáng.",
+        "long": "Bạn truyền cảm hứng cho người khác sống với đam mê và mục đích."
+      },
+      {
+        "STT": "4",
+        "short": "Cường độ cần có vật chứa an toàn.",
+        "long": "Bạn bảo vệ những người bạn quan tâm bằng sự tận tụy mãnh liệt."
+      },
+      {
+        "STT": "5",
+        "short": "Trực giác ghi nhớ những gì tâm trí quên.",
+        "long": "Bạn chứng minh rằng sức mạnh và sự nhạy cảm có thể cùng tồn tại."
+      },
+      {
+        "STT": "6",
+        "short": "Lòng trung thành là sự trung thực không sợ hãi.",
+        "long": "Bạn hiểu rằng kết thúc chỉ là sự biến đổi trá hình."
+      },
+      {
+        "STT": "7",
+        "short": "Sự ám ảnh sẽ được cải thiện khi được hướng dẫn.",
+        "long": "Bạn hiểu rằng sự dễ bị tổn thương chính là gốc rễ của sự thân mật thực sự."
+      },
+      {
+        "STT": "8",
+        "short": "Sức mạnh thầm lặng có thể di chuyển núi.",
+        "long": "Bạn coi trọng lòng trung thành hơn bất cứ điều gì và sẽ không ngần ngại trao đi lòng trung thành khi đã giành được sự tin tưởng."
+      },
+      {
+        "STT": "9",
+        "short": "Bí mật sẽ thu hẹp lại dưới ánh sáng mặt trời.",
+        "long": "Độ sâu của bạn chính là sức mạnh của bạn — bạn nhìn thấy những gì ẩn sâu bên dưới bề mặt khi người khác chỉ lướt qua."
+      },
+      {
+        "STT": "10",
+        "short": "Lột da để tồn tại.",
+        "long": "Sự quyết tâm của bạn khiến bạn trở nên không thể ngăn cản khi trái tim bạn đã cam kết."
+      },
+      {
+        "STT": "11",
+        "short": "Biến đổi hoặc bị thời gian kéo đi.",
+        "long": "Sự mạnh mẽ của bạn có thể thay đổi tình hình và tạo ra sự thay đổi ở nơi cần thiết nhất."
+      },
+      {
+        "STT": "12",
+        "short": "Niềm tin là một quá trình xây dựng chậm rãi và thiêng liêng.",
+        "long": "Sự hiện diện của bạn đòi hỏi sự trung thực từ chính bạn và từ người khác."
+      }
+    ]
+  },
+  {
+    "zodiac": "Nhân Mã",
+    "items": [
+      {
+        "STT": "1",
+        "short": "Phiêu lưu là sự lạc quan có kỷ luật.",
+        "long": "Bạn tin rằng tự do liên quan nhiều đến trách nhiệm cũng như sự lựa chọn."
+      },
+      {
+        "STT": "2",
+        "short": "Đặt những câu hỏi táo bạo hơn.",
+        "long": "Bạn truyền cảm hứng cho người khác khám phá vượt ra khỏi vùng an toàn của họ."
+      },
+      {
+        "STT": "3",
+        "short": "Những bức tranh lớn cần những kế hoạch nhỏ.",
+        "long": "Bạn sống với sự cởi mở, đón nhận cơ hội."
+      },
+      {
+        "STT": "4",
+        "short": "Sự thẳng thắn sẽ lan truyền đi xa nhất.",
+        "long": "Bạn chứng minh rằng hy vọng là một dạng lòng can đảm."
+      },
+      {
+        "STT": "5",
+        "short": "Hướng đi sẽ xuất hiện sau khi khởi hành.",
+        "long": "Bạn nhắc mọi người rằng phiêu lưu không chỉ là du lịch — đó là một tư duy."
+      },
+      {
+        "STT": "6",
+        "short": "Tự do tôn trọng trách nhiệm.",
+        "long": "Bạn coi mỗi kết thúc là một khởi đầu mới đáng theo đuổi."
+      },
+      {
+        "STT": "7",
+        "short": "Hy vọng mọi việc sẽ diễn ra đúng như dự kiến.",
+        "long": "Bạn dạy người khác rằng sự phát triển đến từ việc chấp nhận những điều chưa biết."
+      },
+      {
+        "STT": "8",
+        "short": "Tầm nhìn sẽ mở rộng nhờ sự khiêm nhường.",
+        "long": "Tinh thần phiêu lưu của bạn làm cho cuộc sống của mọi người xung quanh trở nên phong phú hơn."
+      },
+      {
+        "STT": "9",
+        "short": "Niềm vui là một mục tiêu di động.",
+        "long": "Sự tò mò nuôi dưỡng trí tuệ của bạn và giúp cuộc sống luôn thú vị."
+      },
+      {
+        "STT": "10",
+        "short": "Cười nhẹ, học sâu.",
+        "long": "Sự trung thực của bạn, mặc dù táo bạo, nhưng bắt nguồn từ sự quan tâm."
+      },
+      {
+        "STT": "11",
+        "short": "Hãy chấp nhận rủi ro một cách tử tế, đừng liều lĩnh.",
+        "long": "Tiếng cười của bạn là lời nhắc nhở rằng niềm vui là một phần thiết yếu của cuộc hành trình."
+      },
+      {
+        "STT": "12",
+        "short": "Đi lang thang để tăng thêm sự ngạc nhiên.",
+        "long": "Sự lạc quan của bạn mở ra những cánh cửa mà sự nghi ngờ sẽ đóng lại."
+      }
+    ]
+  },
+  {
+    "zodiac": "Ma Kết",
+    "items": [
+      {
+        "STT": "1",
+        "short": "Tham vọng tôn vinh nỗ lực không ngừng nghỉ.",
+        "long": "Bạn là bằng chứng cho thấy làm việc chăm chỉ cũng có sức mạnh kỳ diệu."
+      },
+      {
+        "STT": "2",
+        "short": "Ranh giới giúp dự đoán được tiến độ.",
+        "long": "Bạn tạo ra sự an toàn không chỉ cho bản thân mà còn cho những người tin tưởng bạn."
+      },
+      {
+        "STT": "3",
+        "short": "Xây thang chứ không phải bệ đỡ.",
+        "long": "Bạn thấy sức mạnh trong cấu trúc và sự rõ ràng trong kế hoạch."
+      },
+      {
+        "STT": "4",
+        "short": "Leo chậm để đứng vững.",
+        "long": "Bạn truyền cảm hứng cho người khác bằng khả năng tập trung dưới áp lực."
+      },
+      {
+        "STT": "5",
+        "short": "Kỷ luật bảo vệ ước mơ của bạn.",
+        "long": "Bạn biết rằng mục tiêu dài hạn được xây dựng dựa trên thói quen hàng ngày."
+      },
+      {
+        "STT": "6",
+        "short": "Tạo dựng lòng tin và duy trì nó.",
+        "long": "Bạn nhắc nhở thế giới rằng tính nhất quán sẽ chiến thắng cường độ trong thời gian dài."
+      },
+      {
+        "STT": "7",
+        "short": "Sức bền vượt trội hơn sự nhiệt tình.",
+        "long": "Bạn chịu trách nhiệm không phải vì điều đó dễ dàng, mà vì điều đó đúng."
+      },
+      {
+        "STT": "8",
+        "short": "Sự tập trung sẽ hoàn thiện những gì tài năng bắt đầu.",
+        "long": "Bạn hiểu rằng thành công thực sự phải được duy trì chứ không phải vội vã."
+      },
+      {
+        "STT": "9",
+        "short": "Di sản lớn dần theo từng bước chân.",
+        "long": "Tham vọng của bạn vững chắc và có mục đích."
+      },
+      {
+        "STT": "10",
+        "short": "Kế hoạch là lời hứa với chính mình.",
+        "long": "Kỷ luật của bạn sẽ biến giấc mơ thành hiện thực từng bước một."
+      },
+      {
+        "STT": "11",
+        "short": "Độ tin cậy là một điều hiếm có.",
+        "long": "Sự kiên nhẫn của bạn trong quá trình này sẽ tạo ra kết quả lâu dài."
+      },
+      {
+        "STT": "12",
+        "short": "Cấu trúc giải phóng lòng can đảm.",
+        "long": "Sự kiên cường của bạn đến từ việc biết được giá trị của sự kiên trì."
+      }
+    ]
+  },
+  {
+    "zodiac": "Bảo Bình",
+    "items": [
+      {
+        "STT": "1",
+        "short": "Kết nối là công nghệ thực sự.",
+        "long": "Bạn không sợ khác biệt nếu điều đó có nghĩa là bạn phải chân thực."
+      },
+      {
+        "STT": "2",
+        "short": "Sự khác biệt vẫn có thể đáng tin cậy.",
+        "long": "Bạn tin rằng sự đổi mới chỉ có giá trị nếu nó mang lại lợi ích cho tập thể."
+      },
+      {
+        "STT": "3",
+        "short": "Sự đồng cảm thúc đẩy sự đổi mới.",
+        "long": "Bạn ủng hộ những ý tưởng thách thức hiện trạng."
+      },
+      {
+        "STT": "4",
+        "short": "Ý tưởng là nguyên mẫu cho sự thay đổi.",
+        "long": "Bạn tạo ra mối liên hệ giữa con người và những ý tưởng có vẻ như khác biệt hoàn toàn."
+      },
+      {
+        "STT": "5",
+        "short": "Phát minh nhẹ nhàng, bao gồm hào phóng.",
+        "long": "Bạn biết rằng sự tiến bộ thực sự cần có thời gian và sự hợp tác."
+      },
+      {
+        "STT": "6",
+        "short": "Những kẻ nổi loạn tử tế sẽ thiết kế lại tương lai.",
+        "long": "Bạn chứng minh rằng trí tuệ và sự đồng cảm tạo nên một cặp đôi mạnh mẽ."
+      },
+      {
+        "STT": "7",
+        "short": "Sự độc đáo phục vụ cho tập thể.",
+        "long": "Bạn tạo ra sự thay đổi bằng cách chứng minh rằng một người có thể ảnh hưởng đến nhiều người."
+      },
+      {
+        "STT": "8",
+        "short": "Tiến bộ cần những người kiên nhẫn.",
+        "long": "Lòng trắc ẩn của bạn làm cho sự sáng tạo của bạn có ý nghĩa."
+      },
+      {
+        "STT": "9",
+        "short": "Đặt câu hỏi về luật lệ, giữ nguyên tắc.",
+        "long": "Sự độc lập của bạn cho người khác thấy giá trị của lòng tự tin."
+      },
+      {
+        "STT": "10",
+        "short": "Chia sẻ uy tín, nhân lên tác động.",
+        "long": "Sự hiểu biết của bạn thường đến trước thời đại."
+      },
+      {
+        "STT": "11",
+        "short": "Nghĩ rộng và hành động khôn ngoan.",
+        "long": "Sự độc đáo của bạn truyền cảm hứng cho người khác suy nghĩ khác đi."
+      },
+      {
+        "STT": "12",
+        "short": "Tầm nhìn là trách nhiệm trước mắt.",
+        "long": "Tầm nhìn của bạn nhìn thấy những khả năng mà người khác chỉ thấy hạn chế."
+      }
+    ]
+  },
+  {
+    "zodiac": "Song Ngư",
+    "items": [
+      {
+        "STT": "1",
+        "short": "Nghệ thuật giải quyết những vấn đề thầm lặng.",
+        "long": "Bạn tìm thấy ý nghĩa ngay cả trong những khoảnh khắc nhỏ nhất."
+      },
+      {
+        "STT": "2",
+        "short": "Tin tưởng nhẹ nhàng, xây dựng vững chắc.",
+        "long": "Bạn chữa lành bằng sự hiểu biết, không chỉ bằng lời khuyên."
+      },
+      {
+        "STT": "3",
+        "short": "Những giấc mơ phác thảo nên thiết kế của ngày mai.",
+        "long": "Bạn truyền cảm hứng cho người khác tin vào những khả năng vượt xa những gì họ có thể thấy."
+      },
+      {
+        "STT": "4",
+        "short": "Hãy di chuyển xung quanh, đừng cố chen qua.",
+        "long": "Bạn chứng minh rằng trí tưởng tượng là động lực tạo nên sự thay đổi thực sự."
+      },
+      {
+        "STT": "5",
+        "short": "Sự tha thứ giải phóng tương lai của bạn.",
+        "long": "Bạn nhắc mọi người rằng sự mềm mỏng chính là sức mạnh."
+      },
+      {
+        "STT": "6",
+        "short": "Trí tưởng tượng là lòng trắc ẩn thực tế.",
+        "long": "Bạn nhìn thấy vẻ đẹp ở những nơi mà hầu hết mọi người đều bỏ qua."
+      },
+      {
+        "STT": "7",
+        "short": "Lòng tốt sống lâu hơn sự thông minh.",
+        "long": "Bạn dạy rằng lòng trắc ẩn là một hành động, không chỉ là một cảm xúc."
+      },
+      {
+        "STT": "8",
+        "short": "Những điều bí ẩn thúc đẩy công việc có ý nghĩa.",
+        "long": "Khả năng thích nghi của bạn trôi chảy như nước, phù hợp với mọi yêu cầu của cuộc sống."
+      },
+      {
+        "STT": "9",
+        "short": "Phần còn lại sẽ tiết lộ lộ trình.",
+        "long": "Sự sáng tạo của bạn biến cảm xúc thành nghệ thuật và ý tưởng thành phép thuật."
+      },
+      {
+        "STT": "10",
+        "short": "Độ nhạy cảm nhận được các lối tắt.",
+        "long": "Những giấc mơ của bạn chính là bản thiết kế cho tương lai mà bạn muốn tạo ra."
+      },
+      {
+        "STT": "11",
+        "short": "Tập trung nhẹ nhàng làm sắc nét trực giác.",
+        "long": "Sự đồng cảm cho phép bạn cảm nhận thế giới theo cách mà người khác không thể."
+      },
+      {
+        "STT": "12",
+        "short": "Sự dịu dàng là sức mạnh chiến lược.",
+        "long": "Trực giác sẽ dẫn dắt bạn ngay cả khi không có logic."
+      }
+    ]
+  }
+]

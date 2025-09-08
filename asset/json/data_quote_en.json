@@ -1,0 +1,782 @@
+[
+  {
+    "zodiac": "Aries",
+    "items": [
+      {
+        "STT": 1,
+        "short": "Lead with courage, refine with patience.",
+        "long": "Confidence grows not from avoiding failure, but from charging ahead knowing you can rise after every fall."
+      },
+      {
+        "STT": 2,
+        "short": "Small sparks start bold journeys.",
+        "long": "Even the smallest spark of your determination can ignite a wildfire of change in yourself and others."
+      },
+      {
+        "STT": 3,
+        "short": "Act first, then shape the path.",
+        "long": "Every challenge is an open invitation for your courage to grow stronger and your confidence to blaze brighter."
+      },
+      {
+        "STT": 4,
+        "short": "Brave hearts learn by doing.",
+        "long": "Lead not just with strength, but with the vision to see opportunities where others see dead ends."
+      },
+      {
+        "STT": 5,
+        "short": "Energy rises where focus goes.",
+        "long": "Life rewards the ones who act — be the reason something incredible exists tomorrow that didn’t exist today."
+      },
+      {
+        "STT": 6,
+        "short": "Begin before you feel ready.",
+        "long": "Obstacles are simply detours that reveal just how resourceful and relentless you can be."
+      },
+      {
+        "STT": 7,
+        "short": "Make fear your favorite teacher.",
+        "long": "Passion fuels you, but focus will take you further — marry the two and watch the impossible become routine."
+      },
+      {
+        "STT": 8,
+        "short": "Directness clears hidden doors.",
+        "long": "The world follows those who dare to take the first step without needing every answer in advance."
+      },
+      {
+        "STT": 9,
+        "short": "Courage grows from tiny tries.",
+        "long": "When fear whispers limits, answer with action that declares you are boundless."
+      },
+      {
+        "STT": 10,
+        "short": "Turn impulse into intention.",
+        "long": "You were born to inspire action, to prove that bravery is contagious and momentum is a choice."
+      },
+      {
+        "STT": 11,
+        "short": "Move fast, mend kindly.",
+        "long": "Your bold spirit was never meant to wait in line — step forward, create your own path, and lead with fearless intent."
+      },
+      {
+        "STT": 12,
+        "short": "Fire needs purpose to shine.",
+        "long": "Your energy is a gift — use it to break ground where no one else dared to start."
+      }
+    ]
+  },
+  {
+    "zodiac": "Taurus",
+    "items": [
+      {
+        "STT": 1,
+        "short": "Build comfort that fuels courage.",
+        "long": "Even in a noisy world, your quiet consistency speaks louder than any empty promise."
+      },
+      {
+        "STT": 2,
+        "short": "Choose quality, honor limits.",
+        "long": "Every choice you make builds a foundation for something greater than yourself, and that is your legacy."
+      },
+      {
+        "STT": 3,
+        "short": "Commit, and let roots hold you.",
+        "long": "Steadiness is your superpower — trust that slow, deliberate steps will carry you further than any reckless sprint ever could."
+      },
+      {
+        "STT": 4,
+        "short": "Grounded hearts carry heavy dreams.",
+        "long": "Success for you is not about speed, but about crafting something worth keeping for years to come."
+      },
+      {
+        "STT": 5,
+        "short": "Patience makes beauty practical.",
+        "long": "You build lives, dreams, and futures brick by brick, with the patience to make them last a lifetime."
+      },
+      {
+        "STT": 6,
+        "short": "Protect peace, then pursue progress.",
+        "long": "You know that beauty is best when paired with durability — what you create will stand the test of time."
+      },
+      {
+        "STT": 7,
+        "short": "Quiet effort compounds into strength.",
+        "long": "You remind others that true luxury is peace of mind and the comfort of knowing who you are."
+      },
+      {
+        "STT": 8,
+        "short": "Slow changes stick the longest.",
+        "long": "You teach the world that patience isn’t waiting — it’s working quietly until the result is undeniable."
+      },
+      {
+        "STT": 9,
+        "short": "Soft persistence reshapes stone.",
+        "long": "Your calm presence has the power to anchor storms, both in yourself and in those around you."
+      },
+      {
+        "STT": 10,
+        "short": "Stability is a brave choice.",
+        "long": "Your determination turns every “maybe” into a “definitely” when given enough time to nurture it."
+      },
+      {
+        "STT": 11,
+        "short": "Steady steps outlast sudden sprints.",
+        "long": "Your loyalty makes people feel safe enough to grow roots and bloom where they are planted."
+      },
+      {
+        "STT": 12,
+        "short": "Value grows with consistent care.",
+        "long": "Your stability is a gift in a world that changes too fast for most to catch their breath."
+      }
+    ]
+  },
+  {
+    "zodiac": "Gemini",
+    "items": [
+      {
+        "STT": 1,
+        "short": "Change your angle, not your aim.",
+        "long": "Conversation is your craft — with each word, you open doors to understanding and connection."
+      },
+      {
+        "STT": 2,
+        "short": "Conversation is moving thought.",
+        "long": "Every conversation with you is an adventure, and that is a rare and precious gift."
+      },
+      {
+        "STT": 3,
+        "short": "Curiosity connects unexpected dots.",
+        "long": "Variety fuels you — every new experience is another page in the story you are writing about yourself."
+      },
+      {
+        "STT": 4,
+        "short": "Flexibility is focused freedom.",
+        "long": "You are proof that adaptability is a form of brilliance, able to thrive in whatever environment you enter."
+      },
+      {
+        "STT": 5,
+        "short": "Ideas need air, not cages.",
+        "long": "You connect people who would otherwise never meet, weaving communities from threads of shared ideas."
+      },
+      {
+        "STT": 6,
+        "short": "Learn twice by teaching once.",
+        "long": "You remind the world that knowledge is meant to be shared, not stored away."
+      },
+      {
+        "STT": 7,
+        "short": "Light thoughts lift heavy days.",
+        "long": "You teach people that the best way to learn is to keep asking questions, even if answers shift over time."
+      },
+      {
+        "STT": 8,
+        "short": "Questions are bridges to insight.",
+        "long": "You turn change into opportunity faster than most can even name the problem."
+      },
+      {
+        "STT": 9,
+        "short": "Speak kindly, edit bravely.",
+        "long": "Your charm is not just in what you say, but in how you listen with genuine curiosity."
+      },
+      {
+        "STT": 10,
+        "short": "Switch lanes to see clearer.",
+        "long": "Your creativity doesn’t just think outside the box — it questions why the box exists at all."
+      },
+      {
+        "STT": 11,
+        "short": "Variety keeps wisdom awake.",
+        "long": "Your dual nature is not a flaw but a spectrum of possibilities others can only dream of having."
+      },
+      {
+        "STT": 12,
+        "short": "Words can wander and still arrive.",
+        "long": "Your mind moves like lightning, sparking ideas that inspire curiosity in everyone you meet."
+      }
+    ]
+  },
+  {
+    "zodiac": "Cancer",
+    "items": [
+      {
+        "STT": 1,
+        "short": "Boundaries let love breathe.",
+        "long": "The comfort you give is as important as the advice you share."
+      },
+      {
+        "STT": 2,
+        "short": "Care deeply, carry lightly.",
+        "long": "You feel deeply, and that empathy is a superpower in a world that often rushes past emotion."
+      },
+      {
+        "STT": 3,
+        "short": "Feelings are fluent guidance.",
+        "long": "You know that trust is built slowly but can last forever when handled with respect."
+      },
+      {
+        "STT": 4,
+        "short": "Gentleness repairs unseen places.",
+        "long": "You protect without smothering, love without condition, and guide without demanding."
+      },
+      {
+        "STT": 5,
+        "short": "Hold close, hold loosely.",
+        "long": "You prove that love in its quietest form is often the most powerful."
+      },
+      {
+        "STT": 6,
+        "short": "Home is any place you heal.",
+        "long": "You remind the world that vulnerability is a bridge, not a weakness."
+      },
+      {
+        "STT": 7,
+        "short": "Nurture what you want to keep.",
+        "long": "You understand that caring for others starts with caring for yourself first."
+      },
+      {
+        "STT": 8,
+        "short": "Protect peace like a promise.",
+        "long": "Your care is a quiet strength that shields others even when they don’t realize they need it."
+      },
+      {
+        "STT": 9,
+        "short": "Rest is responsible courage.",
+        "long": "Your home — whether physical or emotional — is a sanctuary for those lucky enough to be let in."
+      },
+      {
+        "STT": 10,
+        "short": "Roots remember your direction.",
+        "long": "Your intuition reads situations long before others see the full picture."
+      },
+      {
+        "STT": 11,
+        "short": "Sensitivity is strategic clarity.",
+        "long": "Your loyalty keeps relationships steady even through the fiercest storms."
+      },
+      {
+        "STT": 12,
+        "short": "Softness is a sturdy shelter.",
+        "long": "Your presence turns unfamiliar spaces into places of belonging."
+      }
+    ]
+  },
+  {
+    "zodiac": "Leo",
+    "items": [
+      {
+        "STT": 1,
+        "short": "Audacity needs accountability.",
+        "long": "Recognition means little compared to the joy of knowing you made someone else’s day brighter."
+      },
+      {
+        "STT": 2,
+        "short": "Boldness is disciplined light.",
+        "long": "When you believe in something, you throw your whole heart into making it happen."
+      },
+      {
+        "STT": 3,
+        "short": "Bravery looks like showing up.",
+        "long": "You inspire others not by perfection, but by showing the courage to be seen as you are."
+      },
+      {
+        "STT": 4,
+        "short": "Celebrate others to grow yourself.",
+        "long": "You lead with confidence, but you lead best when you lift others up with you."
+      },
+      {
+        "STT": 5,
+        "short": "Confidence is kindness in action.",
+        "long": "You make others braver simply by believing in them."
+      },
+      {
+        "STT": 6,
+        "short": "Gold glows from good work.",
+        "long": "You prove that leadership is about serving as much as it is about guiding."
+      },
+      {
+        "STT": 7,
+        "short": "Lead loudly, listen louder.",
+        "long": "You remind people that self-expression is a right, not a privilege."
+      },
+      {
+        "STT": 8,
+        "short": "Pride hums when purpose leads.",
+        "long": "You understand that true power is gracious, not loud."
+      },
+      {
+        "STT": 9,
+        "short": "Share your spotlight generously.",
+        "long": "Your generosity makes you magnetic; people feel valued simply by being around you."
+      },
+      {
+        "STT": 10,
+        "short": "Shine to help others see.",
+        "long": "Your light doesn’t just shine — it warms, inspires, and draws others out of their own shadows."
+      },
+      {
+        "STT": 11,
+        "short": "Warmth wins longer than force.",
+        "long": "Your passion makes ordinary moments feel like celebrations."
+      },
+      {
+        "STT": 12,
+        "short": "Your roar can also reassure.",
+        "long": "Your pride is strongest when it comes from achieving something with integrity."
+      }
+    ]
+  },
+  {
+    "zodiac": "Virgo",
+    "items": [
+      {
+        "STT": 1,
+        "short": "Care is craft you can see.",
+        "long": "You find satisfaction in turning chaos into clarity."
+      },
+      {
+        "STT": 2,
+        "short": "Clarity is the kindest tool.",
+        "long": "You help others see that progress is built on small, consistent improvements."
+      },
+      {
+        "STT": 3,
+        "short": "Details decide the outcome.",
+        "long": "You hold yourself to high standards because you know you’re capable of meeting them."
+      },
+      {
+        "STT": 4,
+        "short": "Edit today to ease tomorrow.",
+        "long": "You prove that precision and compassion can exist side by side."
+      },
+      {
+        "STT": 5,
+        "short": "Honest feedback honors potential.",
+        "long": "You remind the world that preparation is an act of love."
+      },
+      {
+        "STT": 6,
+        "short": "Improve gently, sustain greatly.",
+        "long": "You see what others miss and use it to make life smoother for everyone around you."
+      },
+      {
+        "STT": 7,
+        "short": "Order is kindness to time.",
+        "long": "You understand that organization is freedom in disguise."
+      },
+      {
+        "STT": 8,
+        "short": "Perfect is patient practice.",
+        "long": "Your attention to detail turns good work into extraordinary results."
+      },
+      {
+        "STT": 9,
+        "short": "Precision makes progress peaceful.",
+        "long": "Your care shows in the way you refine, improve, and perfect what matters most."
+      },
+      {
+        "STT": 10,
+        "short": "Reduce noise, reveal meaning.",
+        "long": "Your patience with the process creates results worth waiting for."
+      },
+      {
+        "STT": 11,
+        "short": "Small fixes free big futures.",
+        "long": "Your practicality is the balance between dreams and reality."
+      },
+      {
+        "STT": 12,
+        "short": "Systems save future energy.",
+        "long": "Your reliability makes you a quiet pillar in any group or project."
+      }
+    ]
+  },
+  {
+    "zodiac": "Libra",
+    "items": [
+      {
+        "STT": 1,
+        "short": "Agreements keep courage connected.",
+        "long": "You believe that elegance comes from kindness, not just appearance."
+      },
+      {
+        "STT": 2,
+        "short": "Balance is active, not passive.",
+        "long": "You help others see multiple sides of the same story."
+      },
+      {
+        "STT": 3,
+        "short": "Beauty begins with empathy.",
+        "long": "You inspire others to work together, not against each other."
+      },
+      {
+        "STT": 4,
+        "short": "Choose fairness, then choose again.",
+        "long": "You know that true connection comes from listening as much as speaking."
+      },
+      {
+        "STT": 5,
+        "short": "Compromise, not self‑erasure.",
+        "long": "You prove that peace is built, not found."
+      },
+      {
+        "STT": 6,
+        "short": "Diplomacy shapes hard truths.",
+        "long": "You remind the world that fairness is not about sameness, but about understanding what each person truly needs."
+      },
+      {
+        "STT": 7,
+        "short": "Elegant choices earn trust.",
+        "long": "You see beauty in balance and work to create it wherever you go."
+      },
+      {
+        "STT": 8,
+        "short": "Gentleness can still be firm.",
+        "long": "You understand that compromise is not weakness but wisdom."
+      },
+      {
+        "STT": 9,
+        "short": "Grace grows from good boundaries.",
+        "long": "Your diplomacy can turn tense moments into opportunities for growth."
+      },
+      {
+        "STT": 10,
+        "short": "Harmony needs honest edges.",
+        "long": "Your gift is finding harmony where others see only conflict."
+      },
+      {
+        "STT": 11,
+        "short": "Listen for the middle music.",
+        "long": "Your presence can calm a room before you even speak."
+      },
+      {
+        "STT": 12,
+        "short": "Shared wins last longer.",
+        "long": "Your sense of justice makes you a trusted voice in any discussion."
+      }
+    ]
+  },
+  {
+    "zodiac": "Scorpio",
+    "items": [
+      {
+        "STT": 1,
+        "short": "Courage is truth without armor.",
+        "long": "You are unafraid to face the darker parts of life in order to grow."
+      },
+      {
+        "STT": 2,
+        "short": "Depth makes devotion durable.",
+        "long": "You can see potential even in what others consider broken."
+      },
+      {
+        "STT": 3,
+        "short": "Guarded hearts can still glow.",
+        "long": "You inspire others to live with passion and purpose."
+      },
+      {
+        "STT": 4,
+        "short": "Intensity needs safe containers.",
+        "long": "You protect those you care for with fierce devotion."
+      },
+      {
+        "STT": 5,
+        "short": "Intuition remembers what minds forget.",
+        "long": "You prove that strength and sensitivity can coexist."
+      },
+      {
+        "STT": 6,
+        "short": "Loyalty is fearless honesty.",
+        "long": "You understand that endings are just transformations in disguise."
+      },
+      {
+        "STT": 7,
+        "short": "Obsession refines when guided.",
+        "long": "You understand that vulnerability is the root of true intimacy."
+      },
+      {
+        "STT": 8,
+        "short": "Quiet power moves mountains.",
+        "long": "You value loyalty above all else and give it without hesitation once trust is earned."
+      },
+      {
+        "STT": 9,
+        "short": "Secrets shrink in sunlight.",
+        "long": "Your depth is your strength — you see what’s beneath the surface when others only skim."
+      },
+      {
+        "STT": 10,
+        "short": "Shed skins to stay alive.",
+        "long": "Your determination makes you unstoppable when your heart is committed."
+      },
+      {
+        "STT": 11,
+        "short": "Transform or be tugged by time.",
+        "long": "Your intensity can transform situations and inspire change where it’s needed most."
+      },
+      {
+        "STT": 12,
+        "short": "Trust is a slow, sacred build.",
+        "long": "Your presence demands honesty, from yourself and from others."
+      }
+    ]
+  },
+  {
+    "zodiac": "Sagittarius",
+    "items": [
+      {
+        "STT": 1,
+        "short": "Adventure is disciplined optimism.",
+        "long": "You believe that freedom is as much about responsibility as it is about choice."
+      },
+      {
+        "STT": 2,
+        "short": "Ask bolder questions.",
+        "long": "You inspire others to explore beyond their comfort zones."
+      },
+      {
+        "STT": 3,
+        "short": "Big pictures need small plans.",
+        "long": "You live with an openness that invites opportunity."
+      },
+      {
+        "STT": 4,
+        "short": "Candor travels farthest.",
+        "long": "You prove that hope is a form of courage."
+      },
+      {
+        "STT": 5,
+        "short": "Direction appears after departure.",
+        "long": "You remind people that adventure isn’t just travel — it’s a mindset."
+      },
+      {
+        "STT": 6,
+        "short": "Freedom respects responsibility.",
+        "long": "You see every ending as a new beginning worth chasing."
+      },
+      {
+        "STT": 7,
+        "short": "Hope works when scheduled.",
+        "long": "You teach others that growth comes from embracing the unknown."
+      },
+      {
+        "STT": 8,
+        "short": "Horizons widen with humility.",
+        "long": "Your adventurous spirit makes life richer for everyone around you."
+      },
+      {
+        "STT": 9,
+        "short": "Joy is a moving target.",
+        "long": "Your curiosity fuels your wisdom and keeps life endlessly interesting."
+      },
+      {
+        "STT": 10,
+        "short": "Laugh lightly, learn deeply.",
+        "long": "Your honesty, though bold, is rooted in care."
+      },
+      {
+        "STT": 11,
+        "short": "Risk kindly, not carelessly.",
+        "long": "Your laughter is a reminder that joy is an essential part of the journey."
+      },
+      {
+        "STT": 12,
+        "short": "Wander to sharpen wonder.",
+        "long": "Your optimism opens doors that doubt would have kept closed."
+      }
+    ]
+  },
+  {
+    "zodiac": "Capricorn",
+    "items": [
+      {
+        "STT": 1,
+        "short": "Ambition honors consistent effort.",
+        "long": "You are proof that hard work is its own kind of magic."
+      },
+      {
+        "STT": 2,
+        "short": "Boundaries make progress predictable.",
+        "long": "You create security not just for yourself, but for those who rely on you."
+      },
+      {
+        "STT": 3,
+        "short": "Build ladders, not pedestals.",
+        "long": "You find strength in structure and clarity in planning."
+      },
+      {
+        "STT": 4,
+        "short": "Climb slow to stand strong.",
+        "long": "You inspire others with your ability to stay focused under pressure."
+      },
+      {
+        "STT": 5,
+        "short": "Discipline protects your dreams.",
+        "long": "You know that long-term goals are built on daily habits."
+      },
+      {
+        "STT": 6,
+        "short": "Earn trust, then maintain it.",
+        "long": "You remind the world that consistency beats intensity over the long run."
+      },
+      {
+        "STT": 7,
+        "short": "Endurance outperforms enthusiasm.",
+        "long": "You take responsibility not because it’s easy, but because it’s right."
+      },
+      {
+        "STT": 8,
+        "short": "Focus finishes what talent starts.",
+        "long": "You understand that true success is sustained, not rushed."
+      },
+      {
+        "STT": 9,
+        "short": "Legacy grows by daily steps.",
+        "long": "Your ambition is steady and purposeful."
+      },
+      {
+        "STT": 10,
+        "short": "Plans are promises to yourself.",
+        "long": "Your discipline builds dreams into reality one step at a time."
+      },
+      {
+        "STT": 11,
+        "short": "Reliability is rare brilliance.",
+        "long": "Your patience in the process creates results that last."
+      },
+      {
+        "STT": 12,
+        "short": "Structure sets courage free.",
+        "long": "Your resilience comes from knowing the value of persistence."
+      }
+    ]
+  },
+  {
+    "zodiac": "Aquarius",
+    "items": [
+      {
+        "STT": 1,
+        "short": "Connection is the real technology.",
+        "long": "You are unafraid to be different if it means being authentic."
+      },
+      {
+        "STT": 2,
+        "short": "Different can still be dependable.",
+        "long": "You believe innovation is only worthwhile if it benefits the collective."
+      },
+      {
+        "STT": 3,
+        "short": "Empathy scales innovation.",
+        "long": "You champion ideas that challenge the status quo."
+      },
+      {
+        "STT": 4,
+        "short": "Ideas are prototypes for change.",
+        "long": "You create connections between people and ideas that seem worlds apart."
+      },
+      {
+        "STT": 5,
+        "short": "Invent gently, include generously.",
+        "long": "You know that true progress takes time and collaboration."
+      },
+      {
+        "STT": 6,
+        "short": "Kind rebels redesign futures.",
+        "long": "You prove that intellect and empathy make a powerful pair."
+      },
+      {
+        "STT": 7,
+        "short": "Originality serves the collective.",
+        "long": "You spark change by showing that one person can influence many."
+      },
+      {
+        "STT": 8,
+        "short": "Progress needs patient pilots.",
+        "long": "Your compassion makes your creativity meaningful."
+      },
+      {
+        "STT": 9,
+        "short": "Question rules, keep principles.",
+        "long": "Your independence shows others the value of self-trust."
+      },
+      {
+        "STT": 10,
+        "short": "Share credit, multiply impact.",
+        "long": "Your insight often arrives ahead of its time."
+      },
+      {
+        "STT": 11,
+        "short": "Think wide, act wisely.",
+        "long": "Your originality inspires others to think differently."
+      },
+      {
+        "STT": 12,
+        "short": "Vision is responsibility in advance.",
+        "long": "Your vision sees possibilities where others see limitations."
+      }
+    ]
+  },
+  {
+    "zodiac": "Pisces",
+    "items": [
+      {
+        "STT": 1,
+        "short": "Art solves quiet problems.",
+        "long": "You find meaning in even the smallest moments."
+      },
+      {
+        "STT": 2,
+        "short": "Believe gently, build steadily.",
+        "long": "You heal through understanding, not just advice."
+      },
+      {
+        "STT": 3,
+        "short": "Dreams draft tomorrow’s designs.",
+        "long": "You inspire others to believe in possibilities beyond what they can see."
+      },
+      {
+        "STT": 4,
+        "short": "Flow around, don’t force through.",
+        "long": "You prove that imagination is a force for real change."
+      },
+      {
+        "STT": 5,
+        "short": "Forgiveness frees your future.",
+        "long": "You remind people that softness is a strength."
+      },
+      {
+        "STT": 6,
+        "short": "Imagination is practical compassion.",
+        "long": "You see beauty in places most overlook."
+      },
+      {
+        "STT": 7,
+        "short": "Kindness outlives cleverness.",
+        "long": "You teach that compassion is an action, not just a feeling."
+      },
+      {
+        "STT": 8,
+        "short": "Mysteries motivate meaningful work.",
+        "long": "Your adaptability flows like water, fitting whatever life requires."
+      },
+      {
+        "STT": 9,
+        "short": "Rest reveals the route.",
+        "long": "Your creativity turns emotion into art and ideas into magic."
+      },
+      {
+        "STT": 10,
+        "short": "Sensitivity senses shortcuts.",
+        "long": "Your dreams are blueprints for the future you wish to create."
+      },
+      {
+        "STT": 11,
+        "short": "Soft focus sharpens intuition.",
+        "long": "Your empathy allows you to feel the world in ways others can’t."
+      },
+      {
+        "STT": 12,
+        "short": "Tenderness is strategic strength.",
+        "long": "Your intuition guides you even in the absence of logic."
+      }
+    ]
+  }
+]
